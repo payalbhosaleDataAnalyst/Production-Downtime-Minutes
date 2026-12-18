@@ -1,0 +1,965 @@
+downtime_id,machine_id,machine_name,machine_type,downtime_date,shift,downtime_reason,downtime_minutes,severity,reported_by,resolved_status
+DT000339,M008,Conveyor Unit 01,Conveyor System,2025-08-04,Night,Calibration,63,Critical,OP101,Pending
+DT000184,M004,Injection Molder 02,Injection Molding,2025-07-15,Morning,Quality Inspection Hold,22,Minor,OP110,Resolved
+DT000713,M007,Hydraulic Press 01,Press Machine,2025-07-02,Afternoon,Electrical Fault,17,Minor,OP103,In Progress
+DT000198,M009,CNC Mill 01,CNC Mill,2025-07-24,Morning,Mechanical Breakdown,99,Critical,OP108,In Progress
+DT000142,M004,Injection Molder 02,Injection Molding,2025-08-12,Morning,Quality Inspection Hold,17,Minor,OP101,In Progress
+DT000558,M002,CNC Lathe 02,CNC Lathe,2025-08-11,Afternoon,Preventive Maintenance,5,Minor,,Resolved
+DT000344,M001,CNC Lathe 01,CNC Lathe,2025-06-12,Afternoon,Calibration,61,Major,OP107,In Progress
+DT000161,M002,CNC Lathe 02,CNC Lathe,2025-08-11,Morning,Material Shortage,7,Critical,OP101,Resolved
+DT000170,M003,Injection Molder 01,Injection Molding,2025-07-22,Afternoon,Quality Inspection Hold,13,Minor,OP110,Resolved
+DT000699,M005,Assembly Robot 01,Assembly Robot,2025-07-18,Night,Calibration,54,Major,OP105,Resolved
+DT000939,M002,CNC Lathe 02,CNC Lathe,2025-07-18,Afternoon,Material Shortage,21,Minor,OP105,Resolved
+DT000783,M006,Welding Robot 01,Welding Robot,2025-08-04,Night,Power Outage,5,Minor,OP106,Pending
+DT000280,M002,CNC Lathe 02,CNC Lathe,2025-06-25,Morning,Quality Inspection Hold,66,Critical,OP105,Resolved
+DT000364,M008,Conveyor Unit 01,Conveyor System,2025-07-29,Afternoon,Material Shortage,31,Major,OP103,Pending
+DT000596,M007,Hydraulic Press 01,Press Machine,2025-07-14,Afternoon,Electrical Fault,28,Major,OP110,Resolved
+DT000180,M002,CNC Lathe 02,CNC Lathe,2025-06-17,Afternoon,Calibration,23,Minor,OP107,In Progress
+DT000758,M007,Hydraulic Press 01,Press Machine,2025-08-12,Night,Material Shortage,63,Major,OP106,Resolved
+DT000904,M003,Injection Molder 01,Injection Molding,2025-07-20,Night,Quality Inspection Hold,21,Minor,OP105,Resolved
+DT000072,M008,Conveyor Unit 01,Conveyor System,2025-07-17,Morning,Power Outage,12,Minor,OP103,Resolved
+DT000016,M006,Welding Robot 01,Welding Robot,2025-08-18,Morning,Calibration,67,Major,OP107,Resolved
+DT000415,M010,Laser Cutter 01,Laser Cutter,2025-07-01,Morning,Calibration,134,Critical,OP103,Resolved
+DT000331,M005,Assembly Robot 01,Assembly Robot,2025-08-18,Afternoon,Tool Changeover,30,Major,OP108,Resolved
+DT000206,M003,Injection Molder 01,Injection Molding,2025-06-11,Afternoon,Mechanical Breakdown,20,Minor,OP103,Resolved
+DT000929,M003,Injection Molder 01,Injection Molding,2025-08-02,Afternoon,Quality Inspection Hold,68,Major,OP103,In Progress
+DT000920,M001,CNC Lathe 01,CNC Lathe,2025-06-13,Afternoon,Tool Changeover,22,Minor,OP103,Pending
+DT000520,M009,CNC Mill 01,CNC Mill,2025-08-22,Night,Electrical Fault,19,Minor,OP108,Resolved
+DT000242,M002,CNC Lathe 02,CNC Lathe,2025-08-07,Morning,Operator Unavailable,38,Critical,OP110,Resolved
+DT000375,M001,CNC Lathe 01,CNC Lathe,2025-07-21,Afternoon,Operator Unavailable,36,Major,OP108,Resolved
+DT000729,M006,Welding Robot 01,Welding Robot,2025-07-31,Afternoon,Preventive Maintenance,130,Critical,OP106,Resolved
+DT000173,M005,Assembly Robot 01,Assembly Robot,2025-06-13,Afternoon,Electrical Fault,135,Critical,OP104,Resolved
+DT000638,M007,Hydraulic Press 01,Press Machine,2025-07-25,Night,Operator Unavailable,24,Minor,OP101,In Progress
+DT000383,M002,CNC Lathe 02,CNC Lathe,2025-06-10,Afternoon,Tool Changeover,10,Minor,OP102,In Progress
+DT000938,M002,CNC Lathe 02,CNC Lathe,2025-07-18,Afternoon,Operator Unavailable,62,Major,OP106,Pending
+DT000312,M006,Welding Robot 01,Welding Robot,2025-06-20,Afternoon,Operator Unavailable,41,Major,OP105,Resolved
+DT000825,M005,Assembly Robot 01,Assembly Robot,2025-06-08,Afternoon,PLC/Software Error,13,Minor,OP107,Resolved
+DT000506,M005,Assembly Robot 01,Assembly Robot,2025-08-14,Afternoon,Preventive Maintenance,134,Critical,OP110,Resolved
+DT000941,M003,Injection Molder 01,Injection Molding,2025-08-27,Night,Operator Unavailable,15,Minor,OP107,Pending
+DT000683,M001,CNC Lathe 01,CNC Lathe,2025-07-26,Night,Power Outage,34,Major,OP106,Resolved
+DT000021,M007,Hydraulic Press 01,Press Machine,2025-08-11,Morning,Power Outage,19,Minor,OP102,Resolved
+DT000590,M003,Injection Molder 01,Injection Molding,2025-06-12,Afternoon,Power Outage,36,Major,OP102,Pending
+DT000537,M010,Laser Cutter 01,Laser Cutter,2025-08-28,Night,Calibration,18,Minor,OP108,Resolved
+DT000258,M008,Conveyor Unit 01,Conveyor System,2025-06-16,Afternoon,Operator Unavailable,87,Critical,OP106,Pending
+DT000165,M005,Assembly Robot 01,Assembly Robot,2025-07-14,Afternoon,Tool Changeover,16,Minor,OP108,Resolved
+DT000102,M010,Laser Cutter 01,Laser Cutter,2025-07-29,Night,Electrical Fault,18,Minor,OP102,In Progress
+DT000705,M003,Injection Molder 01,Injection Molding,2025-08-05,Afternoon,Calibration,15,Minor,OP105,Pending
+DT000720,M002,CNC Lathe 02,CNC Lathe,2025-07-04,Afternoon,Power Outage,12,Minor,OP101,Resolved
+DT000292,M008,Conveyor Unit 01,Conveyor System,2025-07-10,Afternoon,Preventive Maintenance,48,Major,OP105,Resolved
+DT000471,M007,Hydraulic Press 01,Press Machine,2025-08-07,Afternoon,Quality Inspection Hold,37,Major,OP102,Resolved
+DT000398,M004,Injection Molder 02,Injection Molding,2025-07-16,Afternoon,Power Outage,58,Major,OP108,Resolved
+DT000657,M007,Hydraulic Press 01,Press Machine,2025-08-01,Morning,Operator Unavailable,23,Major,OP105,Resolved
+DT000428,M010,Laser Cutter 01,Laser Cutter,2025-07-16,Morning,Calibration,5,Minor,OP103,Pending
+DT000868,M007,Hydraulic Press 01,Press Machine,2025-07-11,Night,Electrical Fault,18,Minor,OP104,In Progress
+DT000779,M003,Injection Molder 01,Injection Molding,2025-06-30,Afternoon,Tool Changeover,43,Major,OP109,Resolved
+DT000371,M008,Conveyor Unit 01,Conveyor System,2025-06-01,Night,Material Shortage,22,Minor,OP109,Pending
+DT000038,M009,CNC Mill 01,CNC Mill,2025-07-22,Morning,Calibration,7,Minor,OP102,Resolved
+DT000452,M009,CNC Mill 01,CNC Mill,2025-06-02,Afternoon,Preventive Maintenance,160,Critical,OP104,In Progress
+DT000823,M003,Injection Molder 01,Injection Molding,2025-08-18,Afternoon,Tool Changeover,17,Minor,OP107,Pending
+DT000947,M008,Conveyor Unit 01,Conveyor System,2025-08-12,Night,Operator Unavailable,28,Major,OP110,Resolved
+DT000632,M004,Injection Molder 02,Injection Molding,2025-06-05,Morning,Quality Inspection Hold,8,Minor,OP102,Resolved
+DT000289,M005,Assembly Robot 01,Assembly Robot,2025-08-22,Night,Operator Unavailable,68,Major,OP106,In Progress
+DT000231,M008,Conveyor Unit 01,Conveyor System,2025-07-30,Morning,Power Outage,68,Major,OP105,Resolved
+DT000640,M008,Conveyor Unit 01,Conveyor System,2025-08-29,Afternoon,Material Shortage,26,Major,OP102,Resolved
+DT000200,M006,Welding Robot 01,Welding Robot,2025-08-19,Morning,Calibration,24,Minor,OP105,Resolved
+DT000068,M008,Conveyor Unit 01,Conveyor System,2025-08-28,Afternoon,Quality Inspection Hold,19,Minor,OP103,Resolved
+DT000069,M002,CNC Lathe 02,CNC Lathe,2025-07-29,Afternoon,Mechanical Breakdown,130,Critical,OP103,Resolved
+DT000066,M005,Assembly Robot 01,Assembly Robot,2025-06-18,Afternoon,Material Shortage,54,Major,OP105,Resolved
+DT000718,M002,CNC Lathe 02,CNC Lathe,2025-07-04,Afternoon,Calibration,48,Major,OP106,Resolved
+DT000445,M004,Injection Molder 02,Injection Molding,2025-07-16,Night,Electrical Fault,25,Minor,OP105,Resolved
+DT000559,M005,Assembly Robot 01,Assembly Robot,2025-06-18,Night,Preventive Maintenance,19,Minor,OP106,Resolved
+DT000201,M007,Hydraulic Press 01,Press Machine,2025-07-18,Afternoon,Mechanical Breakdown,20,Minor,OP108,Resolved
+DT000334,M006,Welding Robot 01,Welding Robot,2025-06-29,Night,Operator Unavailable,50,Major,OP101,Pending
+DT000100,M010,Laser Cutter 01,Laser Cutter,2025-06-09,Night,Material Shortage,17,Minor,OP108,Resolved
+DT000933,M001,CNC Lathe 01,CNC Lathe,2025-08-12,Afternoon,Tool Changeover,6,Minor,OP102,Resolved
+DT000194,M002,CNC Lathe 02,CNC Lathe,2025-06-05,Night,Electrical Fault,15,Minor,OP101,Resolved
+DT000943,M009,CNC Mill 01,CNC Mill,2025-07-24,Afternoon,Mechanical Breakdown,55,Major,OP101,Resolved
+DT000793,M002,CNC Lathe 02,CNC Lathe,2025-08-11,Night,Electrical Fault,60,Major,OP101,Resolved
+DT000276,M006,Welding Robot 01,Welding Robot,2025-06-07,Night,Electrical Fault,14,Minor,OP102,Resolved
+DT000892,M005,Assembly Robot 01,Assembly Robot,2025-08-27,Night,PLC/Software Error,56,Major,OP110,Resolved
+DT000357,M007,Hydraulic Press 01,Press Machine,2025-08-29,Night,Calibration,16,Minor,OP110,Resolved
+DT000926,M002,CNC Lathe 02,CNC Lathe,2025-07-03,Morning,Preventive Maintenance,32,Major,OP102,Pending
+DT000356,M007,Hydraulic Press 01,Press Machine,2025-06-02,Night,Electrical Fault,25,Minor,OP105,In Progress
+DT000526,M001,CNC Lathe 01,CNC Lathe,2025-06-09,Night,Preventive Maintenance,55,Major,OP101,Resolved
+DT000008,M002,CNC Lathe 02,CNC Lathe,2025-06-16,Morning,Electrical Fault,10,Minor,OP101,Resolved
+DT000469,M006,Welding Robot 01,Welding Robot,2025-06-08,Morning,Quality Inspection Hold,44,Major,OP102,Resolved
+DT000896,M001,CNC Lathe 01,CNC Lathe,2025-07-08,Night,Operator Unavailable,55,Critical,OP104,Resolved
+DT000531,M003,Injection Molder 01,Injection Molding,2025-08-26,Morning,PLC/Software Error,15,Minor,OP106,Resolved
+DT000530,M010,Laser Cutter 01,Laser Cutter,2025-06-09,Morning,Mechanical Breakdown,21,Minor,OP110,Resolved
+DT000336,M009,CNC Mill 01,CNC Mill,2025-07-29,Afternoon,Quality Inspection Hold,63,Major,OP106,Resolved
+DT000572,M006,Welding Robot 01,Welding Robot,2025-07-22,Night,Operator Unavailable,16,Minor,OP106,In Progress
+DT000316,M005,Assembly Robot 01,Assembly Robot,2025-08-19,Night,Quality Inspection Hold,19,Minor,,Resolved
+DT000848,M003,Injection Molder 01,Injection Molding,2025-07-16,Night,Electrical Fault,5,Minor,OP110,Resolved
+DT000213,M004,Injection Molder 02,Injection Molding,2025-07-17,Night,Mechanical Breakdown,97,,OP106,In Progress
+DT000676,M005,Assembly Robot 01,Assembly Robot,2025-06-23,Morning,Power Outage,16,Minor,OP107,In Progress
+DT000144,M005,Assembly Robot 01,Assembly Robot,2025-07-24,Morning,Calibration,13,Minor,OP102,Resolved
+DT000712,M007,Hydraulic Press 01,Press Machine,2025-07-02,Afternoon,Quality Inspection Hold,85,Critical,OP101,Resolved
+DT000790,M005,Assembly Robot 01,Assembly Robot,2025-06-09,Night,Quality Inspection Hold,75,Major,OP104,Resolved
+DT000347,M006,Welding Robot 01,Welding Robot,2025-08-18,Night,Mechanical Breakdown,48,Major,OP105,In Progress
+DT000796,M004,Injection Molder 02,Injection Molding,2025-07-11,Afternoon,Calibration,66,Critical,OP105,Resolved
+DT000937,M008,Conveyor Unit 01,Conveyor System,2025-07-11,Night,Quality Inspection Hold,68,Major,OP110,Resolved
+DT000376,M002,CNC Lathe 02,CNC Lathe,2025-07-02,Afternoon,Material Shortage,40,Major,OP103,Pending
+DT000789,M001,CNC Lathe 01,CNC Lathe,2025-06-12,Night,Calibration,12,Minor,OP104,Pending
+DT000607,M005,Assembly Robot 01,Assembly Robot,2025-06-02,Afternoon,Material Shortage,74,Major,OP105,Resolved
+DT000274,M010,Laser Cutter 01,Laser Cutter,2025-07-24,Morning,Tool Changeover,16,Minor,OP103,Resolved
+DT000644,M008,Conveyor Unit 01,Conveyor System,2025-07-10,Night,Quality Inspection Hold,10,Minor,OP105,Resolved
+DT000666,M009,CNC Mill 01,CNC Mill,2025-07-27,Morning,Operator Unavailable,13,Minor,OP105,Resolved
+DT000159,M001,CNC Lathe 01,CNC Lathe,2025-07-28,Morning,Tool Changeover,15,Minor,OP101,Resolved
+DT000881,M007,Hydraulic Press 01,Press Machine,2025-06-27,Afternoon,Quality Inspection Hold,69,Critical,OP109,Resolved
+DT000679,M004,Injection Molder 02,Injection Molding,2025-07-24,Night,Calibration,141,Critical,OP110,Pending
+DT000860,M007,Hydraulic Press 01,Press Machine,2025-08-21,Night,Electrical Fault,20,Major,OP108,Pending
+DT000273,M005,Assembly Robot 01,Assembly Robot,2025-07-16,Afternoon,Tool Changeover,108,Critical,OP108,Pending
+DT000389,M001,CNC Lathe 01,CNC Lathe,2025-07-22,Afternoon,Tool Changeover,42,Major,OP104,In Progress
+DT000418,M010,Laser Cutter 01,Laser Cutter,2025-07-15,Afternoon,PLC/Software Error,203,Critical,OP106,Resolved
+DT000727,M005,Assembly Robot 01,Assembly Robot,2025-08-28,Night,Operator Unavailable,48,Major,OP104,Resolved
+DT000568,M004,Injection Molder 02,Injection Molding,2025-08-27,Afternoon,Power Outage,26,Major,OP109,Resolved
+DT000071,M005,Assembly Robot 01,Assembly Robot,2025-07-15,Morning,Preventive Maintenance,14,Minor,OP110,Resolved
+DT000634,M002,CNC Lathe 02,CNC Lathe,2025-06-02,Afternoon,Preventive Maintenance,11,Minor,OP107,Resolved
+DT000346,M001,CNC Lathe 01,CNC Lathe,2025-06-12,Afternoon,Electrical Fault,13,Minor,OP109,In Progress
+DT000778,M006,Welding Robot 01,Welding Robot,2025-07-04,Afternoon,Mechanical Breakdown,43,Major,OP107,Resolved
+DT000850,M002,CNC Lathe 02,CNC Lathe,2025-06-03,Morning,PLC/Software Error,6,Minor,OP103,Pending
+DT000237,M010,Laser Cutter 01,Laser Cutter,2025-08-14,Morning,PLC/Software Error,110,Critical,OP110,Resolved
+DT000845,M006,Welding Robot 01,Welding Robot,2025-07-14,Morning,Preventive Maintenance,11,Minor,OP102,Resolved
+DT000949,M010,Laser Cutter 01,Laser Cutter,2025-07-08,Morning,Calibration,17,Minor,OP101,Pending
+DT000186,M008,Conveyor Unit 01,Conveyor System,2025-07-16,Morning,Power Outage,9,Minor,OP108,Resolved
+DT000138,M001,CNC Lathe 01,CNC Lathe,2025-08-06,Morning,Material Shortage,48,Major,OP108,Resolved
+DT000748,M002,CNC Lathe 02,CNC Lathe,2025-07-21,Morning,Quality Inspection Hold,5,Minor,OP109,Resolved
+DT000951,M003,Injection Molder 01,Injection Molding,2025-07-15,Morning,Operator Unavailable,5,Major,OP104,Resolved
+DT000399,M003,Injection Molder 01,Injection Molding,2025-06-26,Morning,Preventive Maintenance,74,Major,OP103,Resolved
+DT000817,M003,Injection Molder 01,Injection Molding,2025-08-11,Afternoon,Tool Changeover,13,Minor,OP104,Resolved
+DT000579,M010,Laser Cutter 01,Laser Cutter,2025-06-15,Morning,Mechanical Breakdown,19,Minor,OP102,In Progress
+DT000441,M010,Laser Cutter 01,Laser Cutter,2025-06-18,Night,Electrical Fault,11,Minor,OP109,Resolved
+DT000430,M002,CNC Lathe 02,CNC Lathe,2025-08-28,Night,Electrical Fault,17,Minor,OP105,Resolved
+DT000883,M006,Welding Robot 01,Welding Robot,2025-07-29,Night,PLC/Software Error,15,Minor,OP106,In Progress
+DT000754,M002,CNC Lathe 02,CNC Lathe,2025-07-26,Afternoon,Material Shortage,19,Minor,OP110,Resolved
+DT000780,M003,Injection Molder 01,Injection Molding,2025-06-30,Afternoon,Electrical Fault,11,Minor,OP109,Pending
+DT000075,M009,CNC Mill 01,CNC Mill,2025-06-11,Night,Quality Inspection Hold,16,Minor,OP108,Resolved
+DT000193,M009,CNC Mill 01,CNC Mill,2025-06-26,Night,Calibration,10,Minor,OP101,Resolved
+DT000147,M006,Welding Robot 01,Welding Robot,2025-06-30,Morning,Mechanical Breakdown,15,Minor,OP106,Resolved
+DT000513,M009,CNC Mill 01,CNC Mill,2025-07-28,Night,Power Outage,6,Minor,OP101,Resolved
+DT000085,M009,CNC Mill 01,CNC Mill,2025-07-10,Afternoon,Calibration,16,Minor,OP109,In Progress
+DT000725,M001,CNC Lathe 01,CNC Lathe,2025-06-15,Morning,Preventive Maintenance,11,Minor,OP110,Pending
+DT000668,M005,Assembly Robot 01,Assembly Robot,2025-06-24,Afternoon,Power Outage,6,Minor,OP109,Pending
+DT000663,M008,Conveyor Unit 01,Conveyor System,2025-08-12,Morning,Preventive Maintenance,15,Minor,OP107,Resolved
+DT000803,M007,Hydraulic Press 01,Press Machine,2025-08-19,Afternoon,Power Outage,13,Minor,OP101,Resolved
+DT000143,M005,Assembly Robot 01,Assembly Robot,2025-07-24,Morning,Tool Changeover,16,Minor,OP110,Resolved
+DT000487,M009,CNC Mill 01,CNC Mill,2025-06-04,Morning,Material Shortage,11,Minor,OP102,Pending
+DT000318,M003,Injection Molder 01,Injection Molding,2025-07-02,Morning,PLC/Software Error,16,Minor,OP107,Resolved
+DT000210,M008,Conveyor Unit 01,Conveyor System,2025-08-14,Afternoon,Preventive Maintenance,9,Minor,OP108,In Progress
+DT000438,M009,CNC Mill 01,CNC Mill,2025-07-02,Morning,PLC/Software Error,136,Critical,OP106,In Progress
+DT000509,M007,Hydraulic Press 01,Press Machine,2025-06-27,Night,Material Shortage,15,Minor,OP105,Resolved
+DT000682,M001,CNC Lathe 01,CNC Lathe,2025-07-26,Night,Material Shortage,17,Minor,OP103,Pending
+DT000481,M003,Injection Molder 01,Injection Molding,2025-08-21,Night,Operator Unavailable,15,Major,OP105,In Progress
+DT000735,M007,Hydraulic Press 01,Press Machine,2025-06-26,Afternoon,Tool Changeover,15,Minor,OP105,Resolved
+DT000110,M004,Injection Molder 02,Injection Molding,2025-08-19,Morning,Operator Unavailable,156,Critical,OP102,Resolved
+DT000597,M007,Hydraulic Press 01,Press Machine,2025-07-14,Afternoon,Power Outage,26,Minor,OP102,Resolved
+DT000781,M003,Injection Molder 01,Injection Molding,2025-06-30,Afternoon,Preventive Maintenance,16,Minor,OP104,In Progress
+DT000491,M007,Hydraulic Press 01,Press Machine,2025-06-18,Afternoon,Operator Unavailable,18,Minor,OP103,Pending
+DT000935,M009,CNC Mill 01,CNC Mill,2025-07-06,Night,PLC/Software Error,50,Major,OP103,In Progress
+DT000870,M009,CNC Mill 01,CNC Mill,2025-06-11,Morning,Calibration,18,Minor,OP109,Resolved
+DT000129,M001,CNC Lathe 01,CNC Lathe,2025-08-22,Morning,Electrical Fault,25,Major,OP109,In Progress
+DT000377,M002,CNC Lathe 02,CNC Lathe,2025-07-02,Afternoon,Quality Inspection Hold,5,Minor,OP106,In Progress
+DT000651,M001,CNC Lathe 01,CNC Lathe,2025-06-29,Morning,Mechanical Breakdown,54,Major,OP106,Resolved
+DT000750,M010,Laser Cutter 01,Laser Cutter,2025-06-24,Morning,Electrical Fault,9,Minor,OP109,In Progress
+DT000678,M008,Conveyor Unit 01,Conveyor System,2025-07-22,Afternoon,Power Outage,23,Major,OP107,Resolved
+DT000617,M002,CNC Lathe 02,CNC Lathe,2025-06-13,Night,PLC/Software Error,13,Minor,OP101,Resolved
+DT000553,M003,Injection Molder 01,Injection Molding,2025-08-19,Night,Material Shortage,7,Minor,OP103,Resolved
+DT000642,M001,CNC Lathe 01,CNC Lathe,2025-08-18,Morning,PLC/Software Error,10,Minor,OP109,Resolved
+DT000442,M003,Injection Molder 01,Injection Molding,2025-07-07,Night,PLC/Software Error,21,Minor,OP104,Resolved
+DT000533,M004,Injection Molder 02,Injection Molding,2025-06-17,Morning,Quality Inspection Hold,16,Minor,OP107,Pending
+DT000397,M004,Injection Molder 02,Injection Molding,2025-07-16,Afternoon,Tool Changeover,131,Critical,OP108,Pending
+DT000545,M008,Conveyor Unit 01,Conveyor System,2025-06-02,Morning,Material Shortage,16,Minor,OP102,Resolved
+DT000625,M007,Hydraulic Press 01,Press Machine,2025-06-25,Night,Mechanical Breakdown,10,Minor,OP108,Resolved
+DT000227,M009,CNC Mill 01,CNC Mill,2025-06-30,Night,Quality Inspection Hold,24,Minor,OP107,Resolved
+DT000472,M007,Hydraulic Press 01,Press Machine,2025-06-23,Morning,Power Outage,12,Minor,OP110,Resolved
+DT000232,M008,Conveyor Unit 01,Conveyor System,2025-07-30,Morning,Quality Inspection Hold,16,Minor,OP110,Resolved
+DT000233,M007,Hydraulic Press 01,Press Machine,2025-07-30,Afternoon,Material Shortage,16,Minor,OP108,In Progress
+DT000885,M009,CNC Mill 01,CNC Mill,2025-06-13,Morning,Tool Changeover,11,Minor,OP107,In Progress
+DT000864,M004,Injection Molder 02,Injection Molding,2025-07-11,Morning,Calibration,17,Minor,OP102,In Progress
+DT000923,M004,Injection Molder 02,Injection Molding,2025-08-08,Morning,Power Outage,25,Minor,OP106,Resolved
+DT000328,M002,CNC Lathe 02,CNC Lathe,2025-06-22,Night,PLC/Software Error,141,Critical,OP103,Pending
+DT000285,M010,Laser Cutter 01,Laser Cutter,2025-08-13,Afternoon,Mechanical Breakdown,169,Critical,OP106,In Progress
+DT000153,M006,Welding Robot 01,Welding Robot,2025-08-21,Night,Operator Unavailable,45,Major,OP102,In Progress
+DT000802,M007,Hydraulic Press 01,Press Machine,2025-08-19,Afternoon,Mechanical Breakdown,34,Major,OP103,In Progress
+DT000799,M006,Welding Robot 01,Welding Robot,2025-07-22,Afternoon,Mechanical Breakdown,48,Major,OP109,Resolved
+DT000847,M002,CNC Lathe 02,CNC Lathe,2025-06-25,Afternoon,Quality Inspection Hold,7,Minor,OP110,Resolved
+DT000345,M001,CNC Lathe 01,CNC Lathe,2025-06-12,Afternoon,Preventive Maintenance,24,Minor,OP105,Resolved
+DT000092,M004,Injection Molder 02,Injection Molding,2025-06-09,Afternoon,Material Shortage,111,Critical,OP106,Resolved
+DT000654,M007,Hydraulic Press 01,Press Machine,2025-07-27,Night,Tool Changeover,19,Minor,OP108,In Progress
+DT000228,M009,CNC Mill 01,CNC Mill,2025-06-30,Night,Preventive Maintenance,35,Major,OP106,Resolved
+DT000730,M003,Injection Molder 01,Injection Molding,2025-06-16,Afternoon,Calibration,49,Major,OP103,In Progress
+DT000457,M003,Injection Molder 01,Injection Molding,2025-07-22,Night,Mechanical Breakdown,42,Major,OP110,Resolved
+DT000743,M007,Hydraulic Press 01,Press Machine,2025-06-23,Night,Material Shortage,6,Minor,OP105,In Progress
+DT000294,M005,Assembly Robot 01,Assembly Robot,2025-08-27,Morning,Quality Inspection Hold,19,Minor,OP102,Resolved
+DT000063,M007,Hydraulic Press 01,Press Machine,2025-08-14,Morning,Mechanical Breakdown,23,Minor,OP101,Resolved
+DT000019,M001,CNC Lathe 01,CNC Lathe,2025-06-03,Afternoon,Mechanical Breakdown,62,Major,OP101,Resolved
+DT000653,M007,Hydraulic Press 01,Press Machine,2025-07-27,Night,Calibration,156,Critical,OP108,Pending
+DT000453,M009,CNC Mill 01,CNC Mill,2025-06-02,Afternoon,Tool Changeover,165,Critical,OP110,Resolved
+DT000252,M003,Injection Molder 01,Injection Molding,2025-06-19,Night,Calibration,8,Minor,OP102,Resolved
+DT000716,M007,Hydraulic Press 01,Press Machine,2025-07-30,Morning,PLC/Software Error,217,Critical,OP104,Resolved
+DT000557,M007,Hydraulic Press 01,Press Machine,2025-07-07,Night,Tool Changeover,26,Minor,OP110,Pending
+DT000795,M004,Injection Molder 02,Injection Molding,2025-07-11,Afternoon,Quality Inspection Hold,11,Minor,OP102,Resolved
+DT000023,M001,CNC Lathe 01,CNC Lathe,2025-06-02,Night,Power Outage,96,Critical,OP109,Pending
+DT000268,M004,Injection Molder 02,Injection Molding,2025-07-11,Night,Operator Unavailable,16,Minor,OP103,Resolved
+DT000287,M006,Welding Robot 01,Welding Robot,2025-06-09,Morning,PLC/Software Error,216,Critical,OP103,Resolved
+DT000189,M007,Hydraulic Press 01,Press Machine,2025-06-18,Night,Power Outage,82,Critical,OP107,Resolved
+DT000522,M003,Injection Molder 01,Injection Molding,2025-08-07,Afternoon,Calibration,14,Minor,OP110,Resolved
+DT000711,M001,CNC Lathe 01,CNC Lathe,2025-08-25,Morning,Power Outage,20,Minor,OP107,In Progress
+DT000432,M008,Conveyor Unit 01,Conveyor System,2025-07-30,Night,Power Outage,96,Major,OP101,Resolved
+DT000519,M009,CNC Mill 01,CNC Mill,2025-08-22,Night,Operator Unavailable,84,Major,OP107,Resolved
+DT000311,M003,Injection Molder 01,Injection Molding,2025-06-24,Afternoon,Power Outage,71,Critical,OP102,Resolved
+DT000891,M005,Assembly Robot 01,Assembly Robot,2025-08-27,Night,PLC/Software Error,16,Minor,OP109,Resolved
+DT000433,M005,Assembly Robot 01,Assembly Robot,2025-08-20,Morning,Tool Changeover,17,Minor,OP102,Resolved
+DT000647,M009,CNC Mill 01,CNC Mill,2025-07-19,Afternoon,Electrical Fault,17,Minor,OP102,Resolved
+DT000108,M003,Injection Molder 01,Injection Molding,2025-08-09,Night,Calibration,40,Major,OP105,Resolved
+DT000764,M005,Assembly Robot 01,Assembly Robot,2025-06-27,Night,Calibration,15,Minor,OP108,Resolved
+DT000897,M010,Laser Cutter 01,Laser Cutter,2025-08-22,Morning,Quality Inspection Hold,23,Minor,OP103,Pending
+DT000424,M009,CNC Mill 01,CNC Mill,2025-07-31,Afternoon,Tool Changeover,39,Major,OP103,In Progress
+DT000829,M009,CNC Mill 01,CNC Mill,2025-07-17,Morning,Mechanical Breakdown,29,Critical,OP108,Pending
+DT000296,M002,CNC Lathe 02,CNC Lathe,2025-08-27,Morning,Calibration,182,Critical,OP108,Resolved
+DT000373,M003,Injection Molder 01,Injection Molding,2025-07-09,Morning,PLC/Software Error,23,,OP108,Pending
+DT000895,M006,Welding Robot 01,Welding Robot,2025-07-01,Morning,Preventive Maintenance,14,Minor,OP103,Resolved
+DT000090,M010,Laser Cutter 01,Laser Cutter,2025-07-04,Night,Electrical Fault,15,Minor,OP105,Resolved
+DT000081,M009,CNC Mill 01,CNC Mill,2025-07-10,Morning,Power Outage,8,Minor,OP102,Resolved
+DT000918,M007,Hydraulic Press 01,Press Machine,2025-08-25,Afternoon,Power Outage,9,Minor,OP104,In Progress
+DT000944,M006,Welding Robot 01,Welding Robot,2025-06-21,Morning,Power Outage,146,Critical,OP102,Resolved
+DT000877,M009,CNC Mill 01,CNC Mill,2025-06-09,Morning,Power Outage,16,Minor,OP106,Resolved
+DT000031,M006,Welding Robot 01,Welding Robot,2025-06-27,Afternoon,Operator Unavailable,7,Minor,OP102,In Progress
+DT000011,M006,Welding Robot 01,Welding Robot,2025-07-10,Afternoon,Material Shortage,36,Major,OP105,Resolved
+DT000661,M008,Conveyor Unit 01,Conveyor System,2025-06-26,Afternoon,Electrical Fault,152,Critical,OP101,Resolved
+DT000183,M010,Laser Cutter 01,Laser Cutter,2025-08-12,Night,Preventive Maintenance,18,Minor,OP102,Resolved
+DT000782,M002,CNC Lathe 02,CNC Lathe,2025-08-22,Morning,Quality Inspection Hold,33,Major,OP104,Pending
+DT000341,M001,CNC Lathe 01,CNC Lathe,2025-06-24,Night,Power Outage,28,Major,OP106,Resolved
+DT000251,M006,Welding Robot 01,Welding Robot,2025-08-13,Night,Tool Changeover,39,Major,OP105,Resolved
+DT000437,M009,CNC Mill 01,CNC Mill,2025-07-02,Morning,Operator Unavailable,6,Minor,OP110,In Progress
+DT000259,M004,Injection Molder 02,Injection Molding,2025-06-11,Night,Tool Changeover,8,Minor,OP110,Pending
+DT000158,M008,Conveyor Unit 01,Conveyor System,2025-07-18,Morning,Electrical Fault,28,Minor,OP109,Resolved
+DT000461,M003,Injection Molder 01,Injection Molding,2025-07-29,Afternoon,Mechanical Breakdown,11,Minor,OP105,Resolved
+DT000912,M009,CNC Mill 01,CNC Mill,2025-06-20,Night,Calibration,10,Minor,OP105,Resolved
+DT000078,M002,CNC Lathe 02,CNC Lathe,2025-06-09,Night,Tool Changeover,14,Minor,OP102,In Progress
+DT000788,M001,CNC Lathe 01,CNC Lathe,2025-08-15,Night,Calibration,14,Minor,OP108,Resolved
+DT000002,M007,Hydraulic Press 01,Press Machine,2025-06-17,Night,Preventive Maintenance,59,Critical,OP106,In Progress
+DT000846,M006,Welding Robot 01,Welding Robot,2025-07-14,Morning,Operator Unavailable,48,Major,OP107,In Progress
+DT000214,M009,CNC Mill 01,CNC Mill,2025-07-23,Night,Power Outage,64,Major,OP108,Resolved
+DT000176,M008,Conveyor Unit 01,Conveyor System,2025-07-31,Afternoon,Tool Changeover,53,Major,OP109,Resolved
+DT000427,M004,Injection Molder 02,Injection Molding,2025-07-07,Afternoon,Mechanical Breakdown,17,Minor,OP101,Resolved
+DT000837,M002,CNC Lathe 02,CNC Lathe,2025-07-07,Afternoon,Quality Inspection Hold,8,Major,OP101,Resolved
+DT000622,M004,Injection Molder 02,Injection Molding,2025-08-06,Morning,Material Shortage,21,Minor,OP102,Resolved
+DT000458,M007,Hydraulic Press 01,Press Machine,2025-06-19,Afternoon,Quality Inspection Hold,18,Minor,OP108,Resolved
+DT000879,M004,Injection Molder 02,Injection Molding,2025-08-15,Night,Quality Inspection Hold,8,Minor,OP109,Resolved
+DT000005,M009,CNC Mill 01,CNC Mill,2025-06-25,Night,Preventive Maintenance,37,Major,OP107,In Progress
+DT000463,M007,Hydraulic Press 01,Press Machine,2025-07-31,Afternoon,Operator Unavailable,91,Critical,OP107,Resolved
+DT000199,M006,Welding Robot 01,Welding Robot,2025-08-19,Morning,Preventive Maintenance,17,Minor,OP108,Resolved
+DT000117,M008,Conveyor Unit 01,Conveyor System,2025-06-20,Night,Operator Unavailable,44,Major,OP105,Resolved
+DT000306,M004,Injection Molder 02,Injection Molding,2025-06-12,Afternoon,Electrical Fault,5,Minor,OP101,Pending
+DT000523,M003,Injection Molder 01,Injection Molding,2025-08-07,Afternoon,Preventive Maintenance,142,Critical,OP109,In Progress
+DT000205,M010,Laser Cutter 01,Laser Cutter,2025-07-02,Morning,Calibration,10,Minor,OP108,Resolved
+DT000913,M005,Assembly Robot 01,Assembly Robot,2025-07-31,Afternoon,Power Outage,9,Minor,OP101,Pending
+DT000175,M005,Assembly Robot 01,Assembly Robot,2025-06-13,Afternoon,Preventive Maintenance,113,Critical,OP105,Resolved
+DT000385,M004,Injection Molder 02,Injection Molding,2025-07-31,Morning,Quality Inspection Hold,10,Minor,OP102,Resolved
+DT000203,M010,Laser Cutter 01,Laser Cutter,2025-07-02,Morning,Mechanical Breakdown,37,Major,OP108,Resolved
+DT000694,M001,CNC Lathe 01,CNC Lathe,2025-08-01,Night,Mechanical Breakdown,74,Major,OP102,In Progress
+DT000888,M006,Welding Robot 01,Welding Robot,2025-08-27,Morning,Operator Unavailable,16,Major,OP103,Resolved
+DT000120,M010,Laser Cutter 01,Laser Cutter,2025-06-27,Night,Quality Inspection Hold,8,Minor,OP101,Resolved
+DT000178,M008,Conveyor Unit 01,Conveyor System,2025-07-24,Morning,Operator Unavailable,7,Minor,OP106,Resolved
+DT000477,M009,CNC Mill 01,CNC Mill,2025-07-08,Morning,Tool Changeover,15,Minor,OP108,Pending
+DT000014,M003,Injection Molder 01,Injection Molding,2025-07-07,Afternoon,Tool Changeover,8,Minor,OP104,Resolved
+DT000249,M006,Welding Robot 01,Welding Robot,2025-06-26,Night,Operator Unavailable,10,Minor,OP107,Resolved
+DT000878,M005,Assembly Robot 01,Assembly Robot,2025-07-10,Afternoon,Mechanical Breakdown,26,Minor,OP105,Resolved
+DT000319,M003,Injection Molder 01,Injection Molding,2025-07-02,Morning,Power Outage,29,Major,OP110,Resolved
+DT000489,M006,Welding Robot 01,Welding Robot,2025-08-08,Afternoon,Material Shortage,50,Major,OP107,Pending
+DT000637,M007,Hydraulic Press 01,Press Machine,2025-07-25,Night,Material Shortage,37,Major,OP109,Resolved
+DT000554,M003,Injection Molder 01,Injection Molding,2025-06-25,Night,Preventive Maintenance,127,Critical,OP109,Resolved
+DT000552,M001,CNC Lathe 01,CNC Lathe,2025-07-16,Morning,Power Outage,21,Minor,OP106,Pending
+DT000543,M008,Conveyor Unit 01,Conveyor System,2025-07-28,Night,Operator Unavailable,17,Minor,OP104,Resolved
+DT000615,M004,Injection Molder 02,Injection Molding,2025-07-04,Night,Mechanical Breakdown,152,Critical,OP103,Resolved
+DT000130,M004,Injection Molder 02,Injection Molding,2025-07-08,Morning,Material Shortage,19,Minor,OP109,Pending
+DT000091,M010,Laser Cutter 01,Laser Cutter,2025-06-16,Night,Calibration,14,Minor,OP110,Resolved
+DT000281,M002,CNC Lathe 02,CNC Lathe,2025-06-25,Morning,Preventive Maintenance,82,Critical,OP104,In Progress
+DT000127,M009,CNC Mill 01,CNC Mill,2025-06-06,Night,PLC/Software Error,48,Major,OP101,Pending
+DT000667,M005,Assembly Robot 01,Assembly Robot,2025-06-24,Afternoon,Quality Inspection Hold,8,Minor,OP105,Resolved
+DT000164,M001,CNC Lathe 01,CNC Lathe,2025-08-21,Morning,Material Shortage,5,Minor,OP101,Pending
+DT000112,M006,Welding Robot 01,Welding Robot,2025-06-02,Morning,Material Shortage,139,Critical,OP104,Resolved
+DT000954,M003,Injection Molder 01,Injection Molding,2025-07-30,Afternoon,PLC/Software Error,5,Minor,OP104,Resolved
+DT000733,M001,CNC Lathe 01,CNC Lathe,2025-08-28,Night,Electrical Fault,12,Minor,OP102,Pending
+DT000482,M003,Injection Molder 01,Injection Molding,2025-08-21,Night,Power Outage,73,Critical,OP106,Resolved
+DT000372,M006,Welding Robot 01,Welding Robot,2025-08-11,Afternoon,Operator Unavailable,30,Major,OP109,Resolved
+DT000692,M004,Injection Molder 02,Injection Molding,2025-08-15,Morning,PLC/Software Error,188,Critical,OP103,In Progress
+DT000700,M007,Hydraulic Press 01,Press Machine,2025-08-25,Morning,Mechanical Breakdown,74,Major,OP106,Resolved
+DT000689,M004,Injection Molder 02,Injection Molding,2025-08-11,Morning,PLC/Software Error,26,Major,OP106,Resolved
+DT000464,M007,Hydraulic Press 01,Press Machine,2025-07-31,Afternoon,Power Outage,41,Major,OP107,In Progress
+DT000073,M009,CNC Mill 01,CNC Mill,2025-07-07,Morning,Quality Inspection Hold,5,Minor,OP104,Resolved
+DT000003,M005,Assembly Robot 01,Assembly Robot,2025-06-17,Night,Operator Unavailable,38,Major,OP108,Resolved
+DT000560,M005,Assembly Robot 01,Assembly Robot,2025-07-10,Morning,Tool Changeover,22,Minor,OP104,Resolved
+DT000722,M010,Laser Cutter 01,Laser Cutter,2025-07-03,Afternoon,PLC/Software Error,17,Minor,OP102,Resolved
+DT000310,M003,Injection Molder 01,Injection Molding,2025-06-24,Afternoon,Preventive Maintenance,15,Minor,OP110,Pending
+DT000013,M007,Hydraulic Press 01,Press Machine,2025-08-05,Afternoon,Operator Unavailable,32,Major,OP101,Resolved
+DT000573,M003,Injection Molder 01,Injection Molding,2025-08-04,Night,Calibration,36,Major,OP107,In Progress
+DT000708,M004,Injection Molder 02,Injection Molding,2025-08-26,Afternoon,Mechanical Breakdown,10,Minor,OP110,Pending
+DT000755,M008,Conveyor Unit 01,Conveyor System,2025-08-15,Night,Preventive Maintenance,44,Major,OP102,Resolved
+DT000109,M003,Injection Molder 01,Injection Molding,2025-08-09,Night,Power Outage,12,Minor,OP110,Resolved
+DT000616,M002,CNC Lathe 02,CNC Lathe,2025-06-13,Night,Preventive Maintenance,13,Minor,,In Progress
+DT000505,M008,Conveyor Unit 01,Conveyor System,2025-06-19,Night,PLC/Software Error,16,Minor,OP107,Resolved
+DT000182,M010,Laser Cutter 01,Laser Cutter,2025-08-12,Night,Preventive Maintenance,18,Minor,OP104,In Progress
+DT000323,M005,Assembly Robot 01,Assembly Robot,2025-08-13,Morning,Quality Inspection Hold,8,Minor,OP110,Pending
+DT000914,M005,Assembly Robot 01,Assembly Robot,2025-07-31,Afternoon,Electrical Fault,53,Major,OP101,Resolved
+DT000309,M008,Conveyor Unit 01,Conveyor System,2025-06-12,Morning,Electrical Fault,10,Minor,OP109,In Progress
+DT000724,M008,Conveyor Unit 01,Conveyor System,2025-08-26,Night,Operator Unavailable,26,Minor,OP104,Resolved
+DT000305,M003,Injection Molder 01,Injection Molding,2025-06-16,Night,Electrical Fault,102,Critical,OP107,Resolved
+DT000833,M006,Welding Robot 01,Welding Robot,2025-06-17,Afternoon,PLC/Software Error,27,Minor,OP109,In Progress
+DT000313,M005,Assembly Robot 01,Assembly Robot,2025-07-07,Morning,Calibration,24,Minor,OP106,Resolved
+DT000043,M003,Injection Molder 01,Injection Molding,2025-08-13,Afternoon,Quality Inspection Hold,24,Major,OP110,Resolved
+DT000843,M001,CNC Lathe 01,CNC Lathe,2025-06-26,Night,Electrical Fault,50,Major,OP108,Pending
+DT000609,M001,CNC Lathe 01,CNC Lathe,2025-08-15,Morning,Preventive Maintenance,91,Critical,OP110,In Progress
+DT000512,M006,Welding Robot 01,Welding Robot,2025-08-04,Afternoon,Calibration,21,Minor,OP108,Pending
+DT000400,M003,Injection Molder 01,Injection Molding,2025-06-10,Morning,Quality Inspection Hold,8,Minor,OP105,Resolved
+DT000855,M006,Welding Robot 01,Welding Robot,2025-08-20,Morning,PLC/Software Error,156,Critical,OP110,Pending
+DT000867,M008,Conveyor Unit 01,Conveyor System,2025-06-18,Morning,Material Shortage,23,Minor,OP108,Resolved
+DT000295,M002,CNC Lathe 02,CNC Lathe,2025-08-27,Morning,Mechanical Breakdown,13,Minor,OP109,Resolved
+DT000536,M006,Welding Robot 01,Welding Robot,2025-06-06,Morning,Quality Inspection Hold,12,Minor,OP105,Pending
+DT000836,M002,CNC Lathe 02,CNC Lathe,2025-07-07,Afternoon,Calibration,46,Major,OP110,Resolved
+DT000898,M003,Injection Molder 01,Injection Molding,2025-07-31,Morning,Calibration,66,Major,OP106,Resolved
+DT000348,M002,CNC Lathe 02,CNC Lathe,2025-07-11,Morning,Material Shortage,21,Minor,OP106,In Progress
+DT000934,M001,CNC Lathe 01,CNC Lathe,2025-08-12,Afternoon,Operator Unavailable,8,Minor,OP108,Pending
+DT000672,M003,Injection Molder 01,Injection Molding,2025-07-13,Morning,Power Outage,73,Critical,OP101,Resolved
+DT000401,M003,Injection Molder 01,Injection Molding,2025-06-10,Morning,Tool Changeover,13,Minor,OP103,Pending
+DT000056,M002,CNC Lathe 02,CNC Lathe,2025-07-23,Afternoon,Mechanical Breakdown,16,Major,OP102,Pending
+DT000756,M008,Conveyor Unit 01,Conveyor System,2025-08-15,Night,Mechanical Breakdown,47,Major,OP106,Pending
+DT000217,M010,Laser Cutter 01,Laser Cutter,2025-08-06,Night,Material Shortage,37,Major,OP109,Resolved
+DT000674,M009,CNC Mill 01,CNC Mill,2025-06-17,Morning,Mechanical Breakdown,16,Minor,OP107,Resolved
+DT000041,M002,CNC Lathe 02,CNC Lathe,2025-06-13,Afternoon,Preventive Maintenance,19,Minor,OP105,Pending
+DT000456,M003,Injection Molder 01,Injection Molding,2025-07-22,Night,Quality Inspection Hold,111,Critical,OP105,Resolved
+DT000813,M005,Assembly Robot 01,Assembly Robot,2025-08-20,Afternoon,Calibration,15,Minor,OP107,Resolved
+DT000838,M001,CNC Lathe 01,CNC Lathe,2025-07-02,Night,PLC/Software Error,25,Minor,OP102,Resolved
+DT000684,M010,Laser Cutter 01,Laser Cutter,2025-07-09,Night,Operator Unavailable,38,Major,OP106,In Progress
+DT000179,M002,CNC Lathe 02,CNC Lathe,2025-08-15,Morning,Power Outage,9,Minor,OP102,Resolved
+DT000177,M008,Conveyor Unit 01,Conveyor System,2025-07-31,Afternoon,Electrical Fault,16,Minor,OP110,In Progress
+DT000772,M008,Conveyor Unit 01,Conveyor System,2025-06-27,Night,Preventive Maintenance,6,Minor,OP107,Resolved
+DT000059,M003,Injection Molder 01,Injection Molding,2025-07-17,Morning,Quality Inspection Hold,55,Major,OP106,Pending
+DT000420,M009,CNC Mill 01,CNC Mill,2025-06-06,Morning,Operator Unavailable,22,Minor,OP103,In Progress
+DT000439,M010,Laser Cutter 01,Laser Cutter,2025-06-18,Morning,PLC/Software Error,16,Minor,OP102,Resolved
+DT000017,M003,Injection Molder 01,Injection Molding,2025-08-25,Morning,Quality Inspection Hold,63,Major,OP106,Pending
+DT000466,M001,CNC Lathe 01,CNC Lathe,2025-08-07,Afternoon,Power Outage,18,Minor,OP105,Resolved
+DT000673,M002,CNC Lathe 02,CNC Lathe,2025-08-01,Night,Mechanical Breakdown,37,Major,OP108,Resolved
+DT000863,M004,Injection Molder 02,Injection Molding,2025-07-11,Morning,Power Outage,17,Minor,OP110,Resolved
+DT000660,M006,Welding Robot 01,Welding Robot,2025-06-24,Morning,Operator Unavailable,18,Minor,OP101,Resolved
+DT000550,M002,CNC Lathe 02,CNC Lathe,2025-07-10,Morning,Quality Inspection Hold,31,Major,OP104,Resolved
+DT000827,M003,Injection Molder 01,Injection Molding,2025-08-15,Morning,Material Shortage,168,Critical,OP106,In Progress
+DT000853,M004,Injection Molder 02,Injection Molding,2025-07-30,Morning,Preventive Maintenance,9,,OP107,Resolved
+DT000440,M010,Laser Cutter 01,Laser Cutter,2025-06-18,Night,Material Shortage,21,Minor,OP105,Resolved
+DT000908,M002,CNC Lathe 02,CNC Lathe,2025-08-18,Morning,Material Shortage,25,Minor,OP108,In Progress
+DT000633,M006,Welding Robot 01,Welding Robot,2025-06-09,Night,Material Shortage,17,Minor,OP106,Resolved
+DT000380,M002,CNC Lathe 02,CNC Lathe,2025-07-31,Morning,Material Shortage,16,Minor,OP107,In Progress
+DT000030,M008,Conveyor Unit 01,Conveyor System,2025-06-12,Night,Electrical Fault,14,Minor,OP105,Resolved
+DT000921,M001,CNC Lathe 01,CNC Lathe,2025-06-13,Afternoon,Power Outage,12,Minor,OP102,Resolved
+DT000366,M010,Laser Cutter 01,Laser Cutter,2025-08-08,Night,Operator Unavailable,69,Major,OP108,Pending
+DT000643,M002,CNC Lathe 02,CNC Lathe,2025-06-20,Afternoon,Calibration,151,Critical,OP105,Resolved
+DT000454,M009,CNC Mill 01,CNC Mill,2025-06-02,Afternoon,Electrical Fault,21,Minor,OP107,Resolved
+DT000392,M009,CNC Mill 01,CNC Mill,2025-08-11,Afternoon,Operator Unavailable,41,Major,OP101,Resolved
+DT000460,M002,CNC Lathe 02,CNC Lathe,2025-06-28,Afternoon,Tool Changeover,39,Major,OP109,In Progress
+DT000204,M010,Laser Cutter 01,Laser Cutter,2025-07-02,Morning,PLC/Software Error,155,Critical,OP108,Resolved
+DT000033,M001,CNC Lathe 01,CNC Lathe,2025-06-06,Afternoon,Power Outage,74,Major,OP105,Resolved
+DT000859,M007,Hydraulic Press 01,Press Machine,2025-08-21,Night,Tool Changeover,16,Minor,,Pending
+DT000497,M010,Laser Cutter 01,Laser Cutter,2025-06-24,Afternoon,Operator Unavailable,81,Major,OP101,Pending
+DT000157,M001,CNC Lathe 01,CNC Lathe,2025-06-17,Night,PLC/Software Error,14,Minor,OP107,Pending
+DT000882,M002,CNC Lathe 02,CNC Lathe,2025-06-11,Night,Operator Unavailable,12,Minor,OP104,Resolved
+DT000335,M002,CNC Lathe 02,CNC Lathe,2025-08-28,Morning,Tool Changeover,5,Major,OP101,Resolved
+DT000503,M007,Hydraulic Press 01,Press Machine,2025-06-03,Afternoon,Material Shortage,41,Major,OP102,Pending
+DT000961,M006,Welding Robot 01,Welding Robot,2025-07-17,Morning,Electrical Fault,15,Minor,OP108,Pending
+DT000627,M007,Hydraulic Press 01,Press Machine,2025-07-25,Afternoon,Calibration,12,Minor,OP108,In Progress
+DT000600,M007,Hydraulic Press 01,Press Machine,2025-06-04,Afternoon,Quality Inspection Hold,58,Major,OP103,Pending
+DT000004,M005,Assembly Robot 01,Assembly Robot,2025-06-17,Night,Operator Unavailable,6,Minor,OP108,Pending
+DT000581,M002,CNC Lathe 02,CNC Lathe,2025-06-03,Afternoon,Quality Inspection Hold,174,Critical,OP103,Pending
+DT000131,M004,Injection Molder 02,Injection Molding,2025-06-20,Afternoon,PLC/Software Error,40,Major,OP103,In Progress
+DT000602,M009,CNC Mill 01,CNC Mill,2025-06-26,Morning,Operator Unavailable,36,Major,OP109,Pending
+DT000343,M001,CNC Lathe 01,CNC Lathe,2025-06-24,Night,Material Shortage,20,Minor,OP107,Resolved
+DT000804,M007,Hydraulic Press 01,Press Machine,2025-06-10,Night,Tool Changeover,16,Minor,OP106,Resolved
+DT000042,M002,CNC Lathe 02,CNC Lathe,2025-06-13,Afternoon,Electrical Fault,8,Minor,OP107,Resolved
+DT000322,M005,Assembly Robot 01,Assembly Robot,2025-08-13,Morning,Electrical Fault,213,Critical,OP101,Resolved
+DT000223,M009,CNC Mill 01,CNC Mill,2025-06-05,Afternoon,Material Shortage,13,Minor,OP107,Resolved
+DT000329,M002,CNC Lathe 02,CNC Lathe,2025-06-22,Night,PLC/Software Error,15,Minor,OP102,In Progress
+DT000516,M010,Laser Cutter 01,Laser Cutter,2025-08-24,Afternoon,Preventive Maintenance,18,Minor,OP103,Resolved
+DT000569,M010,Laser Cutter 01,Laser Cutter,2025-07-17,Morning,Material Shortage,65,Major,OP107,Pending
+DT000114,M003,Injection Molder 01,Injection Molding,2025-08-04,Morning,Quality Inspection Hold,65,Major,OP108,Resolved
+DT000049,M004,Injection Molder 02,Injection Molding,2025-08-28,Afternoon,Preventive Maintenance,26,Minor,OP106,Resolved
+DT000290,M005,Assembly Robot 01,Assembly Robot,2025-08-22,Night,Preventive Maintenance,137,Critical,OP103,Resolved
+DT000493,M003,Injection Molder 01,Injection Molding,2025-08-23,Night,PLC/Software Error,135,Critical,OP108,Resolved
+DT000207,M003,Injection Molder 01,Injection Molding,2025-06-11,Afternoon,Operator Unavailable,22,Minor,OP110,Resolved
+DT000851,M004,Injection Molder 02,Injection Molding,2025-07-21,Morning,Operator Unavailable,28,Major,OP110,Resolved
+DT000410,M007,Hydraulic Press 01,Press Machine,2025-06-11,Afternoon,Material Shortage,17,Minor,OP107,Resolved
+DT000286,M006,Welding Robot 01,Welding Robot,2025-06-09,Morning,Calibration,54,Major,OP107,Pending
+DT000717,M006,Welding Robot 01,Welding Robot,2025-08-25,Night,Quality Inspection Hold,42,Major,OP109,Resolved
+DT000387,M004,Injection Molder 02,Injection Molding,2025-06-23,Afternoon,Calibration,18,Minor,OP102,Resolved
+DT000226,M005,Assembly Robot 01,Assembly Robot,2025-08-02,Night,Electrical Fault,13,Minor,OP105,Pending
+DT000910,M002,CNC Lathe 02,CNC Lathe,2025-08-18,Morning,Calibration,101,Critical,OP103,In Progress
+DT000121,M003,Injection Molder 01,Injection Molding,2025-06-27,Afternoon,Preventive Maintenance,23,Minor,OP107,Resolved
+DT000695,M008,Conveyor Unit 01,Conveyor System,2025-06-24,Morning,Material Shortage,28,Major,OP106,Resolved
+DT000474,M004,Injection Molder 02,Injection Molding,2025-07-23,Morning,Material Shortage,172,Critical,OP108,Resolved
+DT000419,M008,Conveyor Unit 01,Conveyor System,2025-08-22,Night,Calibration,14,Minor,OP101,Resolved
+DT000388,M001,CNC Lathe 01,CNC Lathe,2025-07-22,Afternoon,PLC/Software Error,21,Minor,OP107,In Progress
+DT000794,M004,Injection Molder 02,Injection Molding,2025-07-18,Morning,Tool Changeover,11,Minor,OP107,In Progress
+DT000222,M009,CNC Mill 01,CNC Mill,2025-06-05,Afternoon,Mechanical Breakdown,57,Major,OP102,In Progress
+DT000269,M003,Injection Molder 01,Injection Molding,2025-06-23,Afternoon,Tool Changeover,34,Major,OP106,Resolved
+DT000172,M010,Laser Cutter 01,Laser Cutter,2025-08-26,Night,Operator Unavailable,9,Major,OP107,Resolved
+DT000744,M007,Hydraulic Press 01,Press Machine,2025-06-23,Night,Material Shortage,18,Minor,OP107,Resolved
+DT000739,M003,Injection Molder 01,Injection Molding,2025-08-27,Afternoon,Material Shortage,16,Major,OP109,Resolved
+DT000769,M002,CNC Lathe 02,CNC Lathe,2025-07-10,Afternoon,Operator Unavailable,12,Minor,OP104,Resolved
+DT000826,M003,Injection Molder 01,Injection Molding,2025-08-15,Morning,Operator Unavailable,46,Major,OP102,Resolved
+DT000446,M006,Welding Robot 01,Welding Robot,2025-08-13,Afternoon,Mechanical Breakdown,24,Minor,OP109,Resolved
+DT000511,M008,Conveyor Unit 01,Conveyor System,2025-07-15,Night,PLC/Software Error,16,Minor,OP103,In Progress
+DT000736,M007,Hydraulic Press 01,Press Machine,2025-06-26,Afternoon,Calibration,45,Major,OP107,Resolved
+DT000124,M009,CNC Mill 01,CNC Mill,2025-08-27,Morning,Material Shortage,13,Minor,OP108,In Progress
+DT000413,M009,CNC Mill 01,CNC Mill,2025-06-19,Morning,Mechanical Breakdown,18,Minor,OP103,Resolved
+DT000181,M010,Laser Cutter 01,Laser Cutter,2025-08-12,Night,Power Outage,29,Major,OP109,In Progress
+DT000162,M002,CNC Lathe 02,CNC Lathe,2025-08-11,Morning,PLC/Software Error,50,Major,OP109,Resolved
+DT000687,M004,Injection Molder 02,Injection Molding,2025-08-17,Morning,Preventive Maintenance,14,Minor,OP110,Pending
+DT000485,M008,Conveyor Unit 01,Conveyor System,2025-06-03,Afternoon,Material Shortage,13,Minor,OP101,Resolved
+DT000706,M003,Injection Molder 01,Injection Molding,2025-08-05,Afternoon,Calibration,21,Minor,OP101,Resolved
+DT000118,M004,Injection Molder 02,Injection Molding,2025-07-17,Afternoon,Preventive Maintenance,13,Minor,OP104,Resolved
+DT000621,M010,Laser Cutter 01,Laser Cutter,2025-08-04,Morning,Tool Changeover,61,Major,OP109,Resolved
+DT000928,M010,Laser Cutter 01,Laser Cutter,2025-07-22,Morning,Tool Changeover,12,Minor,OP110,In Progress
+DT000734,M007,Hydraulic Press 01,Press Machine,2025-06-26,Afternoon,Operator Unavailable,11,Minor,OP101,Resolved
+DT000861,M002,CNC Lathe 02,CNC Lathe,2025-06-21,Afternoon,Calibration,37,Major,OP104,Resolved
+DT000646,M009,CNC Mill 01,CNC Mill,2025-07-19,Afternoon,Calibration,13,Minor,OP107,Resolved
+DT000902,M003,Injection Molder 01,Injection Molding,2025-06-17,Afternoon,Quality Inspection Hold,58,Major,OP110,Resolved
+DT000576,M001,CNC Lathe 01,CNC Lathe,2025-07-07,Night,Calibration,28,Major,OP107,Resolved
+DT000884,M006,Welding Robot 01,Welding Robot,2025-07-29,Night,Electrical Fault,28,Major,OP107,In Progress
+DT000241,M002,CNC Lathe 02,CNC Lathe,2025-08-07,Morning,PLC/Software Error,7,Minor,OP102,Resolved
+DT000135,M010,Laser Cutter 01,Laser Cutter,2025-06-09,Afternoon,Preventive Maintenance,15,Minor,OP101,Resolved
+DT000156,M001,CNC Lathe 01,CNC Lathe,2025-06-17,Night,Tool Changeover,44,Major,OP110,In Progress
+DT000354,M007,Hydraulic Press 01,Press Machine,2025-06-02,Night,Preventive Maintenance,7,Minor,OP101,Resolved
+DT000140,M002,CNC Lathe 02,CNC Lathe,2025-06-10,Night,Operator Unavailable,30,Critical,OP103,Resolved
+DT000899,M004,Injection Molder 02,Injection Molding,2025-08-19,Afternoon,Mechanical Breakdown,29,Minor,OP109,Resolved
+DT000448,M007,Hydraulic Press 01,Press Machine,2025-08-26,Afternoon,Tool Changeover,18,Minor,OP102,Resolved
+DT000061,M007,Hydraulic Press 01,Press Machine,2025-08-14,Morning,Electrical Fault,14,Minor,OP101,In Progress
+DT000353,M003,Injection Molder 01,Injection Molding,2025-07-09,Night,Operator Unavailable,46,Major,OP107,Resolved
+DT000574,M003,Injection Molder 01,Injection Molding,2025-08-04,Night,Calibration,19,Minor,OP108,Resolved
+DT000166,M010,Laser Cutter 01,Laser Cutter,2025-08-11,Night,Calibration,115,Critical,OP107,Resolved
+DT000866,M008,Conveyor Unit 01,Conveyor System,2025-06-18,Morning,Electrical Fault,37,Major,OP106,Resolved
+DT000696,M008,Conveyor Unit 01,Conveyor System,2025-06-24,Morning,Quality Inspection Hold,18,Minor,OP102,Resolved
+DT000301,M009,CNC Mill 01,CNC Mill,2025-07-01,Afternoon,Quality Inspection Hold,7,Minor,OP105,Resolved
+DT000215,M009,CNC Mill 01,CNC Mill,2025-07-23,Night,Quality Inspection Hold,24,Major,OP105,Resolved
+DT000408,M005,Assembly Robot 01,Assembly Robot,2025-06-25,Afternoon,Preventive Maintenance,168,Critical,OP107,Pending
+DT000903,M003,Injection Molder 01,Injection Molding,2025-06-17,Afternoon,Quality Inspection Hold,137,Critical,OP102,Resolved
+DT000298,M003,Injection Molder 01,Injection Molding,2025-06-10,Afternoon,Preventive Maintenance,67,Major,OP107,Resolved
+DT000395,M007,Hydraulic Press 01,Press Machine,2025-06-12,Morning,Tool Changeover,22,Minor,OP104,Resolved
+DT000132,M009,CNC Mill 01,CNC Mill,2025-07-22,Night,Calibration,52,Major,OP110,In Progress
+DT000315,M005,Assembly Robot 01,Assembly Robot,2025-07-07,Morning,Operator Unavailable,29,Minor,OP110,Pending
+DT000880,M004,Injection Molder 02,Injection Molding,2025-08-15,Night,Quality Inspection Hold,17,Minor,OP102,Resolved
+DT000728,M005,Assembly Robot 01,Assembly Robot,2025-08-28,Night,Electrical Fault,7,Minor,OP107,In Progress
+DT000703,M006,Welding Robot 01,Welding Robot,2025-08-11,Morning,Quality Inspection Hold,36,Major,OP107,In Progress
+DT000417,M001,CNC Lathe 01,CNC Lathe,2025-08-13,Afternoon,Preventive Maintenance,27,Minor,OP110,Resolved
+DT000541,M003,Injection Molder 01,Injection Molding,2025-06-09,Afternoon,Operator Unavailable,18,,OP109,Resolved
+DT000039,M009,CNC Mill 01,CNC Mill,2025-07-22,Morning,Quality Inspection Hold,48,Major,OP110,Resolved
+DT000250,M006,Welding Robot 01,Welding Robot,2025-08-13,Night,Power Outage,29,Major,OP108,Pending
+DT000601,M009,CNC Mill 01,CNC Mill,2025-06-26,Morning,Preventive Maintenance,17,Minor,OP103,In Progress
+DT000403,M010,Laser Cutter 01,Laser Cutter,2025-07-16,Afternoon,Calibration,14,Minor,OP105,Resolved
+DT000054,M010,Laser Cutter 01,Laser Cutter,2025-07-02,Night,Tool Changeover,49,Major,OP108,Pending
+DT000195,M002,CNC Lathe 02,CNC Lathe,2025-06-05,Night,Material Shortage,65,Critical,OP110,In Progress
+DT000137,M001,CNC Lathe 01,CNC Lathe,2025-08-06,Morning,Operator Unavailable,44,Major,OP103,Resolved
+DT000800,M004,Injection Molder 02,Injection Molding,2025-06-12,Morning,Calibration,33,Major,OP102,Resolved
+DT000849,M006,Welding Robot 01,Welding Robot,2025-06-15,Morning,Mechanical Breakdown,18,Minor,OP105,Resolved
+DT000645,M007,Hydraulic Press 01,Press Machine,2025-07-19,Morning,Mechanical Breakdown,13,Minor,OP104,Resolved
+DT000282,M008,Conveyor Unit 01,Conveyor System,2025-07-24,Night,Tool Changeover,5,Minor,OP109,In Progress
+DT000036,M004,Injection Molder 02,Injection Molding,2025-06-08,Night,Quality Inspection Hold,68,Major,OP110,Resolved
+DT000527,M002,CNC Lathe 02,CNC Lathe,2025-08-05,Morning,Mechanical Breakdown,14,Minor,OP109,In Progress
+DT000670,M007,Hydraulic Press 01,Press Machine,2025-07-25,Morning,Operator Unavailable,18,Minor,OP110,Pending
+DT000842,M003,Injection Molder 01,Injection Molding,2025-08-01,Afternoon,Electrical Fault,13,Minor,OP110,Resolved
+DT000379,M001,CNC Lathe 01,CNC Lathe,2025-08-11,Morning,Calibration,61,Critical,OP106,In Progress
+DT000618,M002,CNC Lathe 02,CNC Lathe,2025-06-13,Night,Tool Changeover,18,Minor,OP110,In Progress
+DT000067,M006,Welding Robot 01,Welding Robot,2025-07-11,Afternoon,Calibration,32,Major,OP104,Pending
+DT000547,M008,Conveyor Unit 01,Conveyor System,2025-08-06,Night,Calibration,56,Major,OP106,Resolved
+DT000917,M001,CNC Lathe 01,CNC Lathe,2025-08-08,Morning,Operator Unavailable,11,Minor,OP109,In Progress
+DT000514,M009,CNC Mill 01,CNC Mill,2025-07-28,Night,Tool Changeover,16,Minor,OP109,Resolved
+DT000053,M002,CNC Lathe 02,CNC Lathe,2025-08-18,Night,Electrical Fault,37,Major,OP107,Resolved
+DT000378,M002,CNC Lathe 02,CNC Lathe,2025-06-02,Night,Quality Inspection Hold,24,Minor,OP110,Pending
+DT000685,M003,Injection Molder 01,Injection Molding,2025-06-04,Night,Operator Unavailable,28,Major,OP107,Resolved
+DT000580,M010,Laser Cutter 01,Laser Cutter,2025-06-15,Morning,Operator Unavailable,14,Minor,OP110,Resolved
+DT000925,M002,CNC Lathe 02,CNC Lathe,2025-07-03,Morning,Calibration,12,Minor,OP105,Resolved
+DT000240,M002,CNC Lathe 02,CNC Lathe,2025-08-07,Morning,Preventive Maintenance,149,Critical,OP106,In Progress
+DT000247,M005,Assembly Robot 01,Assembly Robot,2025-08-08,Night,Mechanical Breakdown,62,Major,OP103,Resolved
+DT000907,M001,CNC Lathe 01,CNC Lathe,2025-07-14,Afternoon,Quality Inspection Hold,12,Minor,OP106,In Progress
+DT000426,M001,CNC Lathe 01,CNC Lathe,2025-08-03,Night,Calibration,166,Critical,OP106,Resolved
+DT000577,M010,Laser Cutter 01,Laser Cutter,2025-06-02,Morning,Power Outage,5,Major,OP108,Resolved
+DT000029,M004,Injection Molder 02,Injection Molding,2025-06-20,Night,Calibration,5,Major,OP101,Pending
+DT000792,M001,CNC Lathe 01,CNC Lathe,2025-07-29,Morning,Preventive Maintenance,6,Minor,OP107,Resolved
+DT000266,M007,Hydraulic Press 01,Press Machine,2025-08-06,Afternoon,Material Shortage,17,Minor,OP102,In Progress
+DT000798,M006,Welding Robot 01,Welding Robot,2025-07-22,Afternoon,Preventive Maintenance,7,Minor,OP109,Pending
+DT000831,M001,CNC Lathe 01,CNC Lathe,2025-08-29,Night,Tool Changeover,45,Major,OP103,Resolved
+DT000245,M010,Laser Cutter 01,Laser Cutter,2025-07-14,Morning,Tool Changeover,19,Minor,OP107,In Progress
+DT000104,M002,CNC Lathe 02,CNC Lathe,2025-06-06,Night,PLC/Software Error,16,Minor,OP109,Pending
+DT000277,M006,Welding Robot 01,Welding Robot,2025-06-07,Night,Electrical Fault,9,Major,OP109,Resolved
+DT000394,M007,Hydraulic Press 01,Press Machine,2025-06-12,Morning,Tool Changeover,11,Minor,OP106,In Progress
+DT000111,M006,Welding Robot 01,Welding Robot,2025-06-02,Morning,PLC/Software Error,147,Critical,OP107,Pending
+DT000077,M004,Injection Molder 02,Injection Molding,2025-06-19,Morning,PLC/Software Error,72,Major,OP102,Resolved
+DT000160,M010,Laser Cutter 01,Laser Cutter,2025-06-18,Afternoon,Calibration,20,Minor,OP101,Pending
+DT000459,M003,Injection Molder 01,Injection Molding,2025-06-03,Afternoon,Tool Changeover,14,Minor,OP101,Pending
+DT000236,M010,Laser Cutter 01,Laser Cutter,2025-08-14,Morning,Material Shortage,5,Minor,OP107,Pending
+DT000465,M005,Assembly Robot 01,Assembly Robot,2025-06-07,Morning,Preventive Maintenance,58,Major,OP107,Pending
+DT000412,M001,CNC Lathe 01,CNC Lathe,2025-08-14,Afternoon,Power Outage,12,Minor,OP101,In Progress
+DT000598,M010,Laser Cutter 01,Laser Cutter,2025-08-07,Morning,Tool Changeover,66,Major,OP101,In Progress
+DT000113,M010,Laser Cutter 01,Laser Cutter,2025-08-28,Morning,Operator Unavailable,52,Critical,OP110,In Progress
+DT000655,M007,Hydraulic Press 01,Press Machine,2025-08-29,Morning,PLC/Software Error,15,Minor,OP106,In Progress
+DT000834,M002,CNC Lathe 02,CNC Lathe,2025-07-13,Night,Quality Inspection Hold,93,Major,OP109,Resolved
+DT000544,M008,Conveyor Unit 01,Conveyor System,2025-06-02,Morning,Preventive Maintenance,17,Minor,OP103,Pending
+DT000963,M006,Welding Robot 01,Welding Robot,2025-07-17,Morning,Mechanical Breakdown,13,Minor,OP109,In Progress
+DT000330,M001,CNC Lathe 01,CNC Lathe,2025-08-05,Morning,Material Shortage,17,Minor,OP104,In Progress
+DT000263,M009,CNC Mill 01,CNC Mill,2025-07-12,Afternoon,Power Outage,17,Minor,OP101,Resolved
+DT000224,M004,Injection Molder 02,Injection Molding,2025-06-16,Night,Calibration,22,Minor,OP105,Pending
+DT000955,M003,Injection Molder 01,Injection Molding,2025-07-30,Afternoon,Tool Changeover,29,Major,OP105,In Progress
+DT000738,M008,Conveyor Unit 01,Conveyor System,2025-07-25,Night,Tool Changeover,22,Minor,OP109,Resolved
+DT000852,M008,Conveyor Unit 01,Conveyor System,2025-06-30,Afternoon,Quality Inspection Hold,15,,OP102,In Progress
+DT000525,M001,CNC Lathe 01,CNC Lathe,2025-06-09,Night,Electrical Fault,15,Major,OP110,Resolved
+DT000665,M009,CNC Mill 01,CNC Mill,2025-07-27,Morning,Material Shortage,23,Minor,OP106,Resolved
+DT000168,M010,Laser Cutter 01,Laser Cutter,2025-06-05,Afternoon,Material Shortage,31,Major,OP109,Resolved
+DT000807,M007,Hydraulic Press 01,Press Machine,2025-06-13,Night,Quality Inspection Hold,13,Minor,OP105,Resolved
+DT000155,M010,Laser Cutter 01,Laser Cutter,2025-06-04,Night,Calibration,10,Minor,OP101,Pending
+DT000915,M003,Injection Molder 01,Injection Molding,2025-06-11,Night,PLC/Software Error,24,Minor,OP103,Resolved
+DT000025,M010,Laser Cutter 01,Laser Cutter,2025-07-05,Night,PLC/Software Error,19,Minor,OP106,Resolved
+DT000444,M003,Injection Molder 01,Injection Molding,2025-07-07,Night,PLC/Software Error,18,Major,OP109,In Progress
+DT000151,M003,Injection Molder 01,Injection Molding,2025-07-23,Morning,Electrical Fault,41,Major,OP107,Resolved
+DT000095,M005,Assembly Robot 01,Assembly Robot,2025-07-30,Afternoon,Quality Inspection Hold,16,Minor,OP107,Pending
+DT000218,M010,Laser Cutter 01,Laser Cutter,2025-08-12,Afternoon,PLC/Software Error,13,Minor,OP104,Resolved
+DT000382,M006,Welding Robot 01,Welding Robot,2025-06-30,Afternoon,Tool Changeover,19,Minor,OP110,In Progress
+DT000024,M001,CNC Lathe 01,CNC Lathe,2025-06-02,Night,Preventive Maintenance,18,Minor,OP101,Resolved
+DT000293,M008,Conveyor Unit 01,Conveyor System,2025-07-10,Afternoon,Tool Changeover,24,Major,OP110,In Progress
+DT000174,M005,Assembly Robot 01,Assembly Robot,2025-06-13,Afternoon,Material Shortage,16,Minor,OP108,In Progress
+DT000101,M010,Laser Cutter 01,Laser Cutter,2025-07-29,Night,Operator Unavailable,13,Minor,OP104,In Progress
+DT000026,M008,Conveyor Unit 01,Conveyor System,2025-07-03,Morning,Calibration,6,Minor,OP101,Resolved
+DT000950,M003,Injection Molder 01,Injection Molding,2025-07-15,Morning,PLC/Software Error,56,Major,OP108,In Progress
+DT000659,M004,Injection Molder 02,Injection Molding,2025-08-08,Afternoon,Mechanical Breakdown,11,Minor,OP107,Resolved
+DT000490,M003,Injection Molder 01,Injection Molding,2025-07-27,Morning,Quality Inspection Hold,20,Minor,OP108,Pending
+DT000566,M002,CNC Lathe 02,CNC Lathe,2025-08-21,Afternoon,Tool Changeover,35,Major,OP105,Resolved
+DT000355,M007,Hydraulic Press 01,Press Machine,2025-06-02,Night,Quality Inspection Hold,8,Minor,OP109,Resolved
+DT000619,M003,Injection Molder 01,Injection Molding,2025-08-21,Morning,Material Shortage,27,Minor,OP101,Resolved
+DT000243,M006,Welding Robot 01,Welding Robot,2025-07-22,Morning,Calibration,23,Minor,OP109,Resolved
+DT000964,M001,CNC Lathe 01,CNC Lathe,2025-08-12,Morning,Tool Changeover,11,Minor,OP104,Pending
+DT000074,M009,CNC Mill 01,CNC Mill,2025-06-11,Night,Tool Changeover,46,Major,OP102,Pending
+DT000930,M003,Injection Molder 01,Injection Molding,2025-08-02,Afternoon,Mechanical Breakdown,14,Minor,OP101,Resolved
+DT000119,M004,Injection Molder 02,Injection Molding,2025-07-17,Afternoon,Preventive Maintenance,20,Minor,OP103,Resolved
+DT000115,M003,Injection Molder 01,Injection Molding,2025-08-04,Morning,Quality Inspection Hold,10,Minor,OP106,Resolved
+DT000521,M009,CNC Mill 01,CNC Mill,2025-08-22,Night,Electrical Fault,12,Minor,OP102,Pending
+DT000006,M009,CNC Mill 01,CNC Mill,2025-06-25,Night,PLC/Software Error,10,Minor,OP110,Resolved
+DT000476,M009,CNC Mill 01,CNC Mill,2025-07-08,Morning,Operator Unavailable,11,Minor,OP108,Resolved
+DT000630,M001,CNC Lathe 01,CNC Lathe,2025-08-02,Afternoon,Tool Changeover,15,Minor,OP104,Pending
+DT000815,M008,Conveyor Unit 01,Conveyor System,2025-07-18,Afternoon,PLC/Software Error,62,Major,OP101,Resolved
+DT000070,M002,CNC Lathe 02,CNC Lathe,2025-07-29,Afternoon,Calibration,79,Major,OP102,Resolved
+DT000015,M006,Welding Robot 01,Welding Robot,2025-08-18,Morning,Electrical Fault,95,Critical,OP109,Resolved
+DT000956,M006,Welding Robot 01,Welding Robot,2025-07-30,Afternoon,Mechanical Breakdown,5,Minor,OP107,In Progress
+DT000594,M005,Assembly Robot 01,Assembly Robot,2025-06-05,Night,Tool Changeover,10,Major,OP105,Resolved
+DT000370,M008,Conveyor Unit 01,Conveyor System,2025-06-01,Night,Quality Inspection Hold,40,Major,OP110,Pending
+DT000079,M002,CNC Lathe 02,CNC Lathe,2025-06-09,Night,Preventive Maintenance,22,Minor,OP108,Resolved
+DT000480,M003,Injection Molder 01,Injection Molding,2025-08-21,Night,Tool Changeover,17,Minor,OP108,Pending
+DT000697,M002,CNC Lathe 02,CNC Lathe,2025-08-29,Morning,Material Shortage,13,Minor,OP106,In Progress
+DT000055,M005,Assembly Robot 01,Assembly Robot,2025-08-29,Morning,Preventive Maintenance,6,Minor,OP104,Resolved
+DT000468,M008,Conveyor Unit 01,Conveyor System,2025-06-05,Night,Calibration,51,Major,OP102,Resolved
+DT000267,M002,CNC Lathe 02,CNC Lathe,2025-08-21,Morning,Material Shortage,22,Minor,OP105,Pending
+DT000757,M010,Laser Cutter 01,Laser Cutter,2025-06-30,Morning,Operator Unavailable,7,Minor,OP107,Resolved
+DT000515,M009,CNC Mill 01,CNC Mill,2025-07-28,Night,Mechanical Breakdown,34,Major,OP105,Resolved
+DT000538,M001,CNC Lathe 01,CNC Lathe,2025-07-24,Night,Tool Changeover,12,Minor,OP108,Resolved
+DT000841,M003,Injection Molder 01,Injection Molding,2025-08-01,Afternoon,Material Shortage,35,Major,OP107,Resolved
+DT000504,M005,Assembly Robot 01,Assembly Robot,2025-06-03,Afternoon,Power Outage,12,Minor,OP110,Resolved
+DT000582,M004,Injection Molder 02,Injection Molding,2025-08-12,Night,Calibration,31,Major,OP108,Resolved
+DT000167,M001,CNC Lathe 01,CNC Lathe,2025-07-20,Night,Power Outage,10,Minor,OP106,Pending
+DT000664,M008,Conveyor Unit 01,Conveyor System,2025-08-12,Morning,Tool Changeover,57,Major,OP105,Resolved
+DT000332,M006,Welding Robot 01,Welding Robot,2025-06-29,Night,Mechanical Breakdown,21,Minor,OP101,In Progress
+DT000693,M001,CNC Lathe 01,CNC Lathe,2025-08-21,Afternoon,PLC/Software Error,18,Minor,OP106,Pending
+DT000248,M006,Welding Robot 01,Welding Robot,2025-06-24,Afternoon,Power Outage,7,Minor,OP101,Resolved
+DT000374,M003,Injection Molder 01,Injection Molding,2025-07-09,Morning,PLC/Software Error,108,Critical,OP107,Resolved
+DT000797,M006,Welding Robot 01,Welding Robot,2025-07-22,Afternoon,Mechanical Breakdown,59,Major,OP108,Resolved
+DT000473,M006,Welding Robot 01,Welding Robot,2025-08-01,Afternoon,Power Outage,67,Major,OP109,Resolved
+DT000500,M005,Assembly Robot 01,Assembly Robot,2025-07-29,Night,Material Shortage,132,Critical,OP103,In Progress
+DT000613,M003,Injection Molder 01,Injection Molding,2025-07-01,Afternoon,Tool Changeover,57,Major,OP108,Resolved
+DT000714,M007,Hydraulic Press 01,Press Machine,2025-07-02,Afternoon,Preventive Maintenance,10,Minor,OP103,Resolved
+DT000564,M001,CNC Lathe 01,CNC Lathe,2025-08-19,Night,Calibration,61,Major,OP105,Resolved
+DT000775,M008,Conveyor Unit 01,Conveyor System,2025-07-23,Morning,Operator Unavailable,45,Critical,OP110,Pending
+DT000308,M008,Conveyor Unit 01,Conveyor System,2025-06-12,Morning,Power Outage,12,Minor,OP106,Resolved
+DT000828,M001,CNC Lathe 01,CNC Lathe,2025-06-16,Morning,Power Outage,67,Major,OP109,Resolved
+DT000578,M010,Laser Cutter 01,Laser Cutter,2025-06-02,Morning,Operator Unavailable,16,Minor,OP106,Resolved
+DT000567,M002,CNC Lathe 02,CNC Lathe,2025-08-21,Afternoon,Material Shortage,5,,OP104,Pending
+DT000502,M005,Assembly Robot 01,Assembly Robot,2025-07-29,Night,Quality Inspection Hold,11,Minor,OP109,Resolved
+DT000235,M003,Injection Molder 01,Injection Molding,2025-07-18,Afternoon,Quality Inspection Hold,17,Minor,OP110,Pending
+DT000691,M004,Injection Molder 02,Injection Molding,2025-08-15,Morning,Operator Unavailable,64,Major,OP108,Resolved
+DT000431,M007,Hydraulic Press 01,Press Machine,2025-08-12,Morning,Electrical Fault,56,Major,OP110,Resolved
+DT000820,M004,Injection Molder 02,Injection Molding,2025-06-04,Night,Power Outage,13,Minor,OP102,Resolved
+DT000192,M009,CNC Mill 01,CNC Mill,2025-06-26,Night,Quality Inspection Hold,58,Critical,OP106,Resolved
+DT000152,M003,Injection Molder 01,Injection Molding,2025-07-23,Morning,Tool Changeover,11,Minor,OP104,Pending
+DT000436,M009,CNC Mill 01,CNC Mill,2025-07-02,Morning,Tool Changeover,14,Minor,OP108,Resolved
+DT000257,M008,Conveyor Unit 01,Conveyor System,2025-06-16,Afternoon,Preventive Maintenance,14,Minor,,In Progress
+DT000740,M007,Hydraulic Press 01,Press Machine,2025-06-06,Afternoon,Preventive Maintenance,9,Minor,OP108,In Progress
+DT000641,M001,CNC Lathe 01,CNC Lathe,2025-08-18,Morning,Quality Inspection Hold,47,Major,OP109,Resolved
+DT000749,M002,CNC Lathe 02,CNC Lathe,2025-07-21,Morning,Tool Changeover,10,Major,OP106,Pending
+DT000542,M010,Laser Cutter 01,Laser Cutter,2025-08-26,Morning,Material Shortage,19,Minor,OP104,Resolved
+DT000570,M010,Laser Cutter 01,Laser Cutter,2025-07-17,Morning,Electrical Fault,50,Major,OP110,In Progress
+DT000583,M004,Injection Molder 02,Injection Molding,2025-08-12,Night,Operator Unavailable,75,Major,OP102,Resolved
+DT000384,M004,Injection Molder 02,Injection Molding,2025-07-31,Morning,Calibration,23,Minor,OP106,Resolved
+DT000146,M010,Laser Cutter 01,Laser Cutter,2025-08-27,Afternoon,Material Shortage,51,Major,OP106,Pending
+DT000774,M008,Conveyor Unit 01,Conveyor System,2025-07-23,Morning,Electrical Fault,35,Major,OP103,Resolved
+DT000854,M001,CNC Lathe 01,CNC Lathe,2025-07-24,Afternoon,Operator Unavailable,48,Major,OP104,In Progress
+DT000534,M006,Welding Robot 01,Welding Robot,2025-06-06,Morning,Operator Unavailable,21,Minor,OP102,Resolved
+DT000216,M007,Hydraulic Press 01,Press Machine,2025-08-22,Night,Power Outage,14,Minor,OP107,In Progress
+DT000732,M002,CNC Lathe 02,CNC Lathe,2025-08-18,Afternoon,Mechanical Breakdown,17,Minor,OP110,Resolved
+DT000869,M007,Hydraulic Press 01,Press Machine,2025-07-11,Night,Material Shortage,5,Minor,OP108,Resolved
+DT000639,M008,Conveyor Unit 01,Conveyor System,2025-08-29,Afternoon,Tool Changeover,95,Critical,OP104,Resolved
+DT000197,M010,Laser Cutter 01,Laser Cutter,2025-06-20,Night,Power Outage,13,Minor,OP105,Resolved
+DT000812,M002,CNC Lathe 02,CNC Lathe,2025-08-26,Afternoon,Operator Unavailable,7,Minor,OP104,Pending
+DT000496,M001,CNC Lathe 01,CNC Lathe,2025-08-06,Afternoon,Calibration,6,Minor,OP103,Pending
+DT000592,M005,Assembly Robot 01,Assembly Robot,2025-06-12,Night,Power Outage,11,Minor,OP104,Resolved
+DT000018,M004,Injection Molder 02,Injection Molding,2025-08-18,Morning,Power Outage,14,Minor,OP109,Pending
+DT000791,M001,CNC Lathe 01,CNC Lathe,2025-07-29,Morning,Material Shortage,42,Major,OP106,In Progress
+DT000028,M008,Conveyor Unit 01,Conveyor System,2025-07-03,Morning,Material Shortage,20,Minor,OP101,Resolved
+DT000278,M006,Welding Robot 01,Welding Robot,2025-06-07,Night,Preventive Maintenance,8,Minor,OP110,Resolved
+DT000396,M007,Hydraulic Press 01,Press Machine,2025-06-12,Morning,Electrical Fault,29,Major,OP105,Pending
+DT000229,M009,CNC Mill 01,CNC Mill,2025-06-30,Night,Power Outage,39,Major,OP102,Resolved
+DT000321,M005,Assembly Robot 01,Assembly Robot,2025-08-13,Morning,PLC/Software Error,57,Major,OP101,In Progress
+DT000148,M005,Assembly Robot 01,Assembly Robot,2025-06-20,Morning,Operator Unavailable,74,Critical,OP110,In Progress
+DT000916,M003,Injection Molder 01,Injection Molding,2025-08-05,Morning,Electrical Fault,27,Major,OP106,Resolved
+DT000495,M002,CNC Lathe 02,CNC Lathe,2025-06-16,Night,Preventive Maintenance,19,Minor,OP106,Resolved
+DT000599,M010,Laser Cutter 01,Laser Cutter,2025-08-07,Morning,Operator Unavailable,12,Minor,OP109,Resolved
+DT000450,M006,Welding Robot 01,Welding Robot,2025-08-12,Night,Electrical Fault,92,Critical,OP105,Resolved
+DT000686,M007,Hydraulic Press 01,Press Machine,2025-07-13,Night,Power Outage,52,Major,OP105,Resolved
+DT000107,M003,Injection Molder 01,Injection Molding,2025-08-17,Night,PLC/Software Error,17,Minor,OP102,Resolved
+DT000351,M009,CNC Mill 01,CNC Mill,2025-07-15,Afternoon,Quality Inspection Hold,5,Minor,OP106,Resolved
+DT000524,M007,Hydraulic Press 01,Press Machine,2025-08-22,Morning,Power Outage,85,Critical,OP108,Resolved
+DT000390,M010,Laser Cutter 01,Laser Cutter,2025-08-26,Afternoon,Operator Unavailable,212,Critical,OP109,Pending
+DT000449,M006,Welding Robot 01,Welding Robot,2025-08-12,Night,Electrical Fault,37,Major,OP105,Resolved
+DT000094,M005,Assembly Robot 01,Assembly Robot,2025-07-30,Afternoon,Quality Inspection Hold,132,Critical,OP102,Resolved
+DT000260,M010,Laser Cutter 01,Laser Cutter,2025-06-27,Afternoon,Mechanical Breakdown,16,Major,OP105,Pending
+DT000555,M007,Hydraulic Press 01,Press Machine,2025-07-07,Night,Preventive Maintenance,53,Major,OP101,Resolved
+DT000857,M004,Injection Molder 02,Injection Molding,2025-07-30,Night,Quality Inspection Hold,14,Minor,OP107,Resolved
+DT000171,M003,Injection Molder 01,Injection Molding,2025-07-22,Afternoon,Power Outage,21,Minor,OP103,In Progress
+DT000255,M010,Laser Cutter 01,Laser Cutter,2025-07-17,Afternoon,Calibration,18,Minor,OP107,In Progress
+DT000603,M009,CNC Mill 01,CNC Mill,2025-06-27,Afternoon,Electrical Fault,16,Minor,OP102,Resolved
+DT000253,M001,CNC Lathe 01,CNC Lathe,2025-08-01,Afternoon,Quality Inspection Hold,18,Minor,OP106,Resolved
+DT000307,M008,Conveyor Unit 01,Conveyor System,2025-06-12,Morning,Power Outage,45,Critical,OP101,Resolved
+DT000548,M008,Conveyor Unit 01,Conveyor System,2025-08-06,Night,Quality Inspection Hold,19,Minor,OP103,Resolved
+DT000766,M004,Injection Molder 02,Injection Molding,2025-06-04,Morning,Tool Changeover,36,Major,OP102,In Progress
+DT000919,M004,Injection Molder 02,Injection Molding,2025-06-03,Afternoon,Operator Unavailable,58,Major,OP108,Resolved
+DT000429,M002,CNC Lathe 02,CNC Lathe,2025-08-28,Night,Power Outage,25,Major,OP108,Resolved
+DT000187,M008,Conveyor Unit 01,Conveyor System,2025-07-16,Morning,Power Outage,99,Critical,OP109,Pending
+DT000270,M004,Injection Molder 02,Injection Molding,2025-06-10,Morning,Preventive Maintenance,15,Minor,OP103,In Progress
+DT000631,M006,Welding Robot 01,Welding Robot,2025-06-11,Night,Calibration,18,Minor,OP109,Pending
+DT000163,M001,CNC Lathe 01,CNC Lathe,2025-08-21,Morning,Tool Changeover,30,Major,OP109,Pending
+DT000414,M009,CNC Mill 01,CNC Mill,2025-06-19,Morning,Power Outage,10,Major,OP101,In Progress
+DT000745,M002,CNC Lathe 02,CNC Lathe,2025-06-14,Night,PLC/Software Error,164,Critical,OP103,Pending
+DT000875,M003,Injection Molder 01,Injection Molding,2025-06-18,Night,Power Outage,11,Minor,OP105,Resolved
+DT000099,M005,Assembly Robot 01,Assembly Robot,2025-08-15,Morning,Mechanical Breakdown,17,Minor,OP106,Resolved
+DT000007,M001,CNC Lathe 01,CNC Lathe,2025-06-05,Night,Calibration,44,Major,OP102,Resolved
+DT000771,M002,CNC Lathe 02,CNC Lathe,2025-08-21,Night,Operator Unavailable,133,Critical,OP108,Pending
+DT000858,M004,Injection Molder 02,Injection Molding,2025-07-30,Night,Electrical Fault,15,Minor,OP106,Resolved
+DT000612,M003,Injection Molder 01,Injection Molding,2025-07-01,Afternoon,Electrical Fault,5,Minor,OP109,Resolved
+DT000230,M006,Welding Robot 01,Welding Robot,2025-07-15,Night,Preventive Maintenance,64,Major,OP107,Resolved
+DT000265,M004,Injection Molder 02,Injection Molding,2025-08-22,Morning,Preventive Maintenance,11,Minor,,Resolved
+DT000369,M008,Conveyor Unit 01,Conveyor System,2025-06-01,Night,Mechanical Breakdown,15,Minor,OP109,Pending
+DT000688,M005,Assembly Robot 01,Assembly Robot,2025-07-04,Morning,Mechanical Breakdown,14,Minor,OP105,Resolved
+DT000830,M008,Conveyor Unit 01,Conveyor System,2025-06-04,Night,Quality Inspection Hold,20,Minor,OP102,Pending
+DT000814,M008,Conveyor Unit 01,Conveyor System,2025-07-18,Afternoon,Material Shortage,16,Minor,OP109,Resolved
+DT000865,M008,Conveyor Unit 01,Conveyor System,2025-06-18,Morning,Mechanical Breakdown,60,Major,OP105,In Progress
+DT000404,M010,Laser Cutter 01,Laser Cutter,2025-07-16,Afternoon,Tool Changeover,113,Critical,OP103,Resolved
+DT000702,M006,Welding Robot 01,Welding Robot,2025-08-11,Morning,Calibration,19,Minor,OP104,Resolved
+DT000611,M009,CNC Mill 01,CNC Mill,2025-08-18,Night,Tool Changeover,29,Major,OP109,Pending
+DT000190,M002,CNC Lathe 02,CNC Lathe,2025-08-19,Night,Quality Inspection Hold,34,Major,OP105,Pending
+DT000333,M006,Welding Robot 01,Welding Robot,2025-06-29,Night,Power Outage,191,Critical,OP103,Resolved
+DT000304,M003,Injection Molder 01,Injection Molding,2025-06-16,Night,Tool Changeover,50,Major,OP107,Pending
+DT000261,M009,CNC Mill 01,CNC Mill,2025-07-07,Night,Preventive Maintenance,17,Minor,OP105,Pending
+DT000145,M008,Conveyor Unit 01,Conveyor System,2025-07-10,Morning,Mechanical Breakdown,97,Major,OP103,Resolved
+DT000628,M001,CNC Lathe 01,CNC Lathe,2025-08-02,Afternoon,Operator Unavailable,41,Major,OP110,Resolved
+DT000284,M010,Laser Cutter 01,Laser Cutter,2025-08-13,Afternoon,Electrical Fault,55,Critical,OP109,Resolved
+DT000822,M008,Conveyor Unit 01,Conveyor System,2025-07-22,Morning,Quality Inspection Hold,30,Major,OP102,Resolved
+DT000012,M006,Welding Robot 01,Welding Robot,2025-07-10,Afternoon,Material Shortage,16,Minor,OP106,Pending
+DT000784,M006,Welding Robot 01,Welding Robot,2025-08-04,Night,Power Outage,13,Minor,OP103,Resolved
+DT000595,M010,Laser Cutter 01,Laser Cutter,2025-08-14,Afternoon,Preventive Maintenance,12,Minor,OP103,Pending
+DT000532,M004,Injection Molder 02,Injection Molding,2025-06-17,Morning,Power Outage,5,Minor,OP105,Resolved
+DT000470,M001,CNC Lathe 01,CNC Lathe,2025-06-04,Afternoon,Power Outage,9,Minor,OP106,Resolved
+DT000128,M009,CNC Mill 01,CNC Mill,2025-06-06,Night,Electrical Fault,18,Minor,OP109,Resolved
+DT000707,M006,Welding Robot 01,Welding Robot,2025-06-13,Afternoon,Power Outage,43,Major,OP104,Resolved
+DT000058,M003,Injection Molder 01,Injection Molding,2025-06-26,Afternoon,Power Outage,13,Minor,OP101,Resolved
+DT000034,M001,CNC Lathe 01,CNC Lathe,2025-08-09,Night,PLC/Software Error,43,Major,OP105,Resolved
+DT000238,M002,CNC Lathe 02,CNC Lathe,2025-07-24,Morning,Tool Changeover,58,Major,OP101,Resolved
+DT000889,M010,Laser Cutter 01,Laser Cutter,2025-07-04,Afternoon,Calibration,12,Minor,OP102,Resolved
+DT000283,M008,Conveyor Unit 01,Conveyor System,2025-07-24,Night,Calibration,18,Minor,OP102,Resolved
+DT000587,M010,Laser Cutter 01,Laser Cutter,2025-06-17,Night,Power Outage,10,Minor,OP110,Resolved
+DT000363,M005,Assembly Robot 01,Assembly Robot,2025-07-07,Afternoon,Quality Inspection Hold,21,Minor,OP107,Resolved
+DT000244,M002,CNC Lathe 02,CNC Lathe,2025-07-19,Morning,Tool Changeover,11,Minor,,Resolved
+DT000604,M007,Hydraulic Press 01,Press Machine,2025-06-30,Afternoon,Mechanical Breakdown,13,Minor,OP108,Resolved
+DT000093,M008,Conveyor Unit 01,Conveyor System,2025-07-18,Night,Preventive Maintenance,24,Minor,OP106,Resolved
+DT000211,M004,Injection Molder 02,Injection Molding,2025-08-20,Night,Operator Unavailable,65,Major,OP103,Resolved
+DT000338,M002,CNC Lathe 02,CNC Lathe,2025-08-20,Afternoon,Preventive Maintenance,49,Major,OP104,In Progress
+DT000701,M006,Welding Robot 01,Welding Robot,2025-08-11,Morning,Mechanical Breakdown,20,Minor,OP106,Resolved
+DT000669,M005,Assembly Robot 01,Assembly Robot,2025-06-24,Afternoon,Mechanical Breakdown,52,Major,OP107,Resolved
+DT000302,M008,Conveyor Unit 01,Conveyor System,2025-08-05,Afternoon,Material Shortage,8,Minor,OP101,Resolved
+DT000086,M007,Hydraulic Press 01,Press Machine,2025-07-16,Night,Mechanical Breakdown,32,Major,OP109,Pending
+DT000191,M002,CNC Lathe 02,CNC Lathe,2025-08-19,Night,Preventive Maintenance,15,Minor,OP109,Pending
+DT000040,M002,CNC Lathe 02,CNC Lathe,2025-06-13,Afternoon,Mechanical Breakdown,177,Critical,OP108,Resolved
+DT000501,M005,Assembly Robot 01,Assembly Robot,2025-07-29,Night,Quality Inspection Hold,21,Minor,OP101,Resolved
+DT000624,M007,Hydraulic Press 01,Press Machine,2025-06-25,Night,Electrical Fault,12,Minor,OP108,Pending
+DT000508,M001,CNC Lathe 01,CNC Lathe,2025-06-09,Afternoon,Preventive Maintenance,17,Minor,OP102,Resolved
+DT000635,M008,Conveyor Unit 01,Conveyor System,2025-08-19,Morning,Mechanical Breakdown,11,Minor,OP103,Resolved
+DT000517,M010,Laser Cutter 01,Laser Cutter,2025-08-24,Afternoon,Operator Unavailable,53,Major,OP107,Resolved
+DT000105,M006,Welding Robot 01,Welding Robot,2025-06-23,Afternoon,Mechanical Breakdown,10,,OP110,Resolved
+DT000776,M004,Injection Molder 02,Injection Molding,2025-07-12,Night,Tool Changeover,16,Minor,OP110,In Progress
+DT000234,M010,Laser Cutter 01,Laser Cutter,2025-07-25,Morning,Calibration,7,Minor,OP103,Resolved
+DT000677,M008,Conveyor Unit 01,Conveyor System,2025-07-22,Afternoon,Tool Changeover,10,Minor,OP107,Pending
+DT000106,M003,Injection Molder 01,Injection Molding,2025-08-17,Night,Operator Unavailable,56,Major,OP103,Resolved
+DT000342,M001,CNC Lathe 01,CNC Lathe,2025-06-24,Night,PLC/Software Error,164,Critical,OP102,In Progress
+DT000894,M006,Welding Robot 01,Welding Robot,2025-07-01,Morning,Power Outage,49,Major,OP110,Resolved
+DT000254,M009,CNC Mill 01,CNC Mill,2025-06-15,Afternoon,Mechanical Breakdown,20,Minor,OP107,Pending
+DT000409,M007,Hydraulic Press 01,Press Machine,2025-06-11,Afternoon,Mechanical Breakdown,77,Major,OP103,Resolved
+DT000423,M009,CNC Mill 01,CNC Mill,2025-07-31,Afternoon,Operator Unavailable,199,Critical,OP105,Resolved
+DT000209,M008,Conveyor Unit 01,Conveyor System,2025-07-07,Night,PLC/Software Error,8,Minor,OP106,Resolved
+DT000945,M006,Welding Robot 01,Welding Robot,2025-06-21,Morning,Mechanical Breakdown,8,Minor,OP109,In Progress
+DT000741,M010,Laser Cutter 01,Laser Cutter,2025-07-21,Afternoon,Tool Changeover,9,Minor,OP108,Resolved
+DT000083,M009,CNC Mill 01,CNC Mill,2025-08-12,Afternoon,Preventive Maintenance,19,Minor,OP103,Resolved
+DT000498,M002,CNC Lathe 02,CNC Lathe,2025-06-01,Night,Tool Changeover,45,Major,OP110,Resolved
+DT000887,M006,Welding Robot 01,Welding Robot,2025-08-27,Morning,Preventive Maintenance,64,Major,OP106,In Progress
+DT000584,M001,CNC Lathe 01,CNC Lathe,2025-06-27,Afternoon,Power Outage,41,Major,OP109,Resolved
+DT000835,M002,CNC Lathe 02,CNC Lathe,2025-07-13,Night,Operator Unavailable,59,Major,OP110,Resolved
+DT000088,M007,Hydraulic Press 01,Press Machine,2025-08-08,Morning,Operator Unavailable,15,Minor,OP107,Resolved
+DT000065,M007,Hydraulic Press 01,Press Machine,2025-08-04,Morning,Preventive Maintenance,11,Minor,OP102,In Progress
+DT000271,M004,Injection Molder 02,Injection Molding,2025-06-10,Morning,Preventive Maintenance,22,Minor,OP105,In Progress
+DT000606,M005,Assembly Robot 01,Assembly Robot,2025-06-24,Night,Tool Changeover,16,Minor,OP101,In Progress
+DT000275,M010,Laser Cutter 01,Laser Cutter,2025-07-24,Morning,PLC/Software Error,38,Major,OP104,Resolved
+DT000931,M003,Injection Molder 01,Injection Molding,2025-08-02,Afternoon,Preventive Maintenance,12,Minor,OP106,Pending
+DT000811,M010,Laser Cutter 01,Laser Cutter,2025-08-18,Morning,Material Shortage,16,Minor,OP108,Resolved
+DT000862,M003,Injection Molder 01,Injection Molding,2025-08-13,Morning,Preventive Maintenance,14,Minor,OP102,Resolved
+DT000154,M006,Welding Robot 01,Welding Robot,2025-08-21,Night,Electrical Fault,15,Minor,OP110,In Progress
+DT000614,M004,Injection Molder 02,Injection Molding,2025-07-04,Night,Calibration,17,Minor,OP107,In Progress
+DT000753,M002,CNC Lathe 02,CNC Lathe,2025-07-26,Afternoon,Electrical Fault,14,Minor,OP107,Pending
+DT000411,M001,CNC Lathe 01,CNC Lathe,2025-07-25,Afternoon,Preventive Maintenance,7,Minor,OP108,Resolved
+DT000777,M010,Laser Cutter 01,Laser Cutter,2025-06-27,Morning,Mechanical Breakdown,5,Minor,OP103,Resolved
+DT000518,M010,Laser Cutter 01,Laser Cutter,2025-08-24,Afternoon,Electrical Fault,17,Minor,OP103,In Progress
+DT000045,M008,Conveyor Unit 01,Conveyor System,2025-08-22,Morning,Quality Inspection Hold,15,Minor,OP105,In Progress
+DT000626,M007,Hydraulic Press 01,Press Machine,2025-08-23,Afternoon,Mechanical Breakdown,130,Critical,OP102,In Progress
+DT000391,M005,Assembly Robot 01,Assembly Robot,2025-07-19,Morning,Power Outage,15,Minor,OP103,Resolved
+DT000221,M007,Hydraulic Press 01,Press Machine,2025-07-21,Afternoon,Mechanical Breakdown,6,Minor,OP110,In Progress
+DT000141,M005,Assembly Robot 01,Assembly Robot,2025-06-30,Morning,Material Shortage,14,Minor,OP108,Resolved
+DT000350,M001,CNC Lathe 01,CNC Lathe,2025-07-10,Night,Calibration,77,Major,OP106,Resolved
+DT000358,M001,CNC Lathe 01,CNC Lathe,2025-07-18,Morning,Preventive Maintenance,129,Critical,OP103,Pending
+DT000723,M010,Laser Cutter 01,Laser Cutter,2025-07-03,Afternoon,Mechanical Breakdown,19,Minor,OP104,In Progress
+DT000134,M009,CNC Mill 01,CNC Mill,2025-07-22,Night,Material Shortage,18,Minor,OP106,Resolved
+DT000262,M009,CNC Mill 01,CNC Mill,2025-08-27,Night,Quality Inspection Hold,54,Major,OP105,In Progress
+DT000279,M008,Conveyor Unit 01,Conveyor System,2025-07-01,Night,Preventive Maintenance,11,Minor,OP108,Resolved
+DT000080,M005,Assembly Robot 01,Assembly Robot,2025-07-21,Morning,Preventive Maintenance,11,Minor,OP108,Resolved
+DT000940,M001,CNC Lathe 01,CNC Lathe,2025-07-04,Night,Quality Inspection Hold,19,Minor,OP108,Resolved
+DT000116,M008,Conveyor Unit 01,Conveyor System,2025-06-20,Night,Material Shortage,13,Minor,OP110,Resolved
+DT000840,M001,CNC Lathe 01,CNC Lathe,2025-07-02,Night,Preventive Maintenance,24,Major,OP103,Resolved
+DT000819,M004,Injection Molder 02,Injection Molding,2025-08-21,Morning,Operator Unavailable,11,Minor,OP105,Resolved
+DT000719,M002,CNC Lathe 02,CNC Lathe,2025-07-04,Afternoon,Tool Changeover,27,Minor,OP105,Resolved
+DT000381,M006,Welding Robot 01,Welding Robot,2025-08-13,Morning,Quality Inspection Hold,17,Minor,OP106,Resolved
+DT000901,M003,Injection Molder 01,Injection Molding,2025-06-17,Afternoon,Mechanical Breakdown,30,Major,OP110,In Progress
+DT000185,M010,Laser Cutter 01,Laser Cutter,2025-06-26,Afternoon,Operator Unavailable,13,Minor,OP101,Resolved
+DT000900,M004,Injection Molder 02,Injection Molding,2025-07-09,Morning,PLC/Software Error,115,Critical,OP102,Resolved
+DT000359,M006,Welding Robot 01,Welding Robot,2025-07-24,Afternoon,Power Outage,10,Minor,OP107,Pending
+DT000037,M007,Hydraulic Press 01,Press Machine,2025-07-02,Morning,Quality Inspection Hold,50,Critical,OP110,Resolved
+DT000340,M008,Conveyor Unit 01,Conveyor System,2025-06-13,Afternoon,Power Outage,16,Major,OP106,Resolved
+DT000942,M009,CNC Mill 01,CNC Mill,2025-07-24,Afternoon,Power Outage,27,Minor,OP108,Resolved
+DT000421,M008,Conveyor Unit 01,Conveyor System,2025-07-08,Night,Tool Changeover,17,Minor,OP110,In Progress
+DT000150,M003,Injection Molder 01,Injection Molding,2025-07-23,Morning,Quality Inspection Hold,52,Critical,OP110,Resolved
+DT000010,M010,Laser Cutter 01,Laser Cutter,2025-08-11,Afternoon,Power Outage,25,Minor,OP109,Pending
+DT000046,M004,Injection Molder 02,Injection Molding,2025-06-30,Afternoon,Power Outage,68,Major,OP106,Resolved
+DT000096,M005,Assembly Robot 01,Assembly Robot,2025-07-30,Afternoon,Quality Inspection Hold,8,Minor,OP110,In Progress
+DT000871,M010,Laser Cutter 01,Laser Cutter,2025-07-29,Afternoon,PLC/Software Error,50,Major,OP107,Pending
+DT000960,M006,Welding Robot 01,Welding Robot,2025-06-10,Afternoon,PLC/Software Error,41,,OP110,Resolved
+DT000549,M008,Conveyor Unit 01,Conveyor System,2025-08-06,Night,Preventive Maintenance,13,Minor,OP104,In Progress
+DT000561,M001,CNC Lathe 01,CNC Lathe,2025-08-18,Night,Preventive Maintenance,85,Critical,OP105,In Progress
+DT000299,M008,Conveyor Unit 01,Conveyor System,2025-08-05,Night,Power Outage,28,Minor,OP105,In Progress
+DT000291,M005,Assembly Robot 01,Assembly Robot,2025-08-22,Night,Power Outage,38,Major,OP110,Pending
+DT000416,M004,Injection Molder 02,Injection Molding,2025-07-30,Afternoon,Calibration,23,Major,OP101,Resolved
+DT000314,M005,Assembly Robot 01,Assembly Robot,2025-07-07,Morning,PLC/Software Error,39,Major,OP104,In Progress
+DT000422,M008,Conveyor Unit 01,Conveyor System,2025-07-08,Night,Quality Inspection Hold,7,Minor,OP104,Resolved
+DT000658,M004,Injection Molder 02,Injection Molding,2025-08-08,Afternoon,Calibration,75,Major,OP109,Resolved
+DT000123,M006,Welding Robot 01,Welding Robot,2025-06-11,Morning,Material Shortage,50,Major,OP108,In Progress
+DT000810,M010,Laser Cutter 01,Laser Cutter,2025-08-18,Morning,Tool Changeover,14,Minor,OP102,In Progress
+DT000787,M002,CNC Lathe 02,CNC Lathe,2025-07-08,Afternoon,Power Outage,24,Minor,OP101,Resolved
+DT000362,M003,Injection Molder 01,Injection Molding,2025-08-22,Night,Operator Unavailable,14,Minor,OP103,In Progress
+DT000337,M009,CNC Mill 01,CNC Mill,2025-07-29,Afternoon,Preventive Maintenance,23,Minor,OP105,Pending
+DT000136,M010,Laser Cutter 01,Laser Cutter,2025-06-09,Afternoon,Quality Inspection Hold,47,Major,OP105,Pending
+DT000818,M007,Hydraulic Press 01,Press Machine,2025-07-18,Night,Calibration,34,Critical,OP107,Resolved
+DT000710,M001,CNC Lathe 01,CNC Lathe,2025-08-25,Morning,Power Outage,67,Major,OP104,Resolved
+DT000770,M004,Injection Molder 02,Injection Molding,2025-08-02,Morning,Quality Inspection Hold,5,Minor,OP106,In Progress
+DT000652,M007,Hydraulic Press 01,Press Machine,2025-07-10,Night,Calibration,23,Minor,OP102,Pending
+DT000368,M006,Welding Robot 01,Welding Robot,2025-06-05,Morning,Tool Changeover,17,Minor,OP104,In Progress
+DT000927,M002,CNC Lathe 02,CNC Lathe,2025-07-03,Morning,Calibration,18,Major,OP103,In Progress
+DT000873,M008,Conveyor Unit 01,Conveyor System,2025-08-19,Afternoon,Material Shortage,14,Minor,OP107,Resolved
+DT000620,M001,CNC Lathe 01,CNC Lathe,2025-08-17,Night,Electrical Fault,27,Major,OP106,Resolved
+DT000009,M010,Laser Cutter 01,Laser Cutter,2025-08-11,Afternoon,Operator Unavailable,84,Critical,OP107,Resolved
+DT000098,M009,CNC Mill 01,CNC Mill,2025-08-22,Morning,Operator Unavailable,9,Minor,OP110,Resolved
+DT000936,M009,CNC Mill 01,CNC Mill,2025-07-06,Night,Operator Unavailable,43,Major,OP107,Resolved
+DT000349,M003,Injection Molder 01,Injection Molding,2025-07-15,Night,PLC/Software Error,12,Minor,OP110,Resolved
+DT000510,M008,Conveyor Unit 01,Conveyor System,2025-07-15,Night,Material Shortage,60,Major,OP110,Pending
+DT000922,M004,Injection Molder 02,Injection Molding,2025-08-26,Night,Calibration,5,Minor,OP104,Resolved
+DT000704,M003,Injection Molder 01,Injection Molding,2025-08-29,Afternoon,Material Shortage,115,Critical,OP106,Pending
+DT000747,M009,CNC Mill 01,CNC Mill,2025-07-25,Afternoon,Preventive Maintenance,9,Minor,OP109,Resolved
+DT000022,M001,CNC Lathe 01,CNC Lathe,2025-06-02,Night,Mechanical Breakdown,15,Minor,OP105,Resolved
+DT000483,M006,Welding Robot 01,Welding Robot,2025-06-17,Morning,Tool Changeover,12,Minor,OP107,Resolved
+DT000932,M004,Injection Molder 02,Injection Molding,2025-08-28,Night,Power Outage,57,Major,OP104,Pending
+DT000406,M005,Assembly Robot 01,Assembly Robot,2025-07-21,Night,Mechanical Breakdown,16,Minor,OP109,Resolved
+DT000785,M006,Welding Robot 01,Welding Robot,2025-08-04,Night,PLC/Software Error,22,Minor,OP106,Resolved
+DT000952,M003,Injection Molder 01,Injection Molding,2025-07-15,Morning,Tool Changeover,144,Critical,OP105,Resolved
+DT000816,M005,Assembly Robot 01,Assembly Robot,2025-06-19,Afternoon,Preventive Maintenance,9,Minor,OP103,Resolved
+DT000479,M005,Assembly Robot 01,Assembly Robot,2025-07-14,Morning,Quality Inspection Hold,50,Major,OP109,Resolved
+DT000591,M006,Welding Robot 01,Welding Robot,2025-07-17,Night,Material Shortage,12,Minor,OP108,Resolved
+DT000492,M007,Hydraulic Press 01,Press Machine,2025-06-18,Afternoon,Quality Inspection Hold,23,Major,OP106,Resolved
+DT000047,M001,CNC Lathe 01,CNC Lathe,2025-07-14,Morning,Quality Inspection Hold,12,Minor,OP106,Resolved
+DT000365,M008,Conveyor Unit 01,Conveyor System,2025-07-29,Afternoon,PLC/Software Error,12,Minor,OP108,Resolved
+DT000297,M002,CNC Lathe 02,CNC Lathe,2025-08-22,Afternoon,PLC/Software Error,49,Major,OP104,Resolved
+DT000050,M009,CNC Mill 01,CNC Mill,2025-07-29,Morning,Mechanical Breakdown,136,Critical,OP106,Resolved
+DT000488,M004,Injection Molder 02,Injection Molding,2025-06-04,Afternoon,Quality Inspection Hold,21,Minor,OP105,Resolved
+DT000225,M003,Injection Molder 01,Injection Molding,2025-07-18,Morning,Calibration,12,Minor,OP108,Resolved
+DT000751,M010,Laser Cutter 01,Laser Cutter,2025-06-24,Morning,Tool Changeover,49,Major,OP108,Resolved
+DT000220,M008,Conveyor Unit 01,Conveyor System,2025-06-13,Night,Quality Inspection Hold,10,Minor,OP104,Resolved
+DT000911,M009,CNC Mill 01,CNC Mill,2025-07-09,Night,Operator Unavailable,17,Minor,OP106,In Progress
+DT000762,M007,Hydraulic Press 01,Press Machine,2025-07-10,Afternoon,PLC/Software Error,22,Minor,OP102,In Progress
+DT000953,M003,Injection Molder 01,Injection Molding,2025-07-30,Afternoon,PLC/Software Error,10,Major,OP105,Resolved
+DT000648,M009,CNC Mill 01,CNC Mill,2025-07-19,Afternoon,Material Shortage,11,Minor,OP107,In Progress
+DT000202,M009,CNC Mill 01,CNC Mill,2025-08-15,Morning,Operator Unavailable,18,Minor,OP107,Resolved
+DT000563,M010,Laser Cutter 01,Laser Cutter,2025-06-23,Night,Material Shortage,21,Major,OP105,Resolved
+DT000623,M002,CNC Lathe 02,CNC Lathe,2025-07-16,Morning,Preventive Maintenance,28,Major,OP104,Resolved
+DT000957,M006,Welding Robot 01,Welding Robot,2025-07-30,Afternoon,Tool Changeover,89,Critical,OP110,In Progress
+DT000064,M009,CNC Mill 01,CNC Mill,2025-08-04,Night,Mechanical Breakdown,5,Minor,OP110,In Progress
+DT000805,M007,Hydraulic Press 01,Press Machine,2025-06-10,Night,Power Outage,12,Minor,OP109,Resolved
+DT000605,M008,Conveyor Unit 01,Conveyor System,2025-07-15,Morning,Electrical Fault,34,Major,OP105,Resolved
+DT000246,M005,Assembly Robot 01,Assembly Robot,2025-08-08,Night,Preventive Maintenance,14,Minor,OP106,In Progress
+DT000443,M003,Injection Molder 01,Injection Molding,2025-07-07,Night,PLC/Software Error,18,Minor,OP102,Resolved
+DT000844,M004,Injection Molder 02,Injection Molding,2025-07-29,Afternoon,Calibration,149,Critical,OP106,Pending
+DT000575,M005,Assembly Robot 01,Assembly Robot,2025-06-20,Night,Preventive Maintenance,19,Minor,OP104,In Progress
+DT000001,M007,Hydraulic Press 01,Press Machine,2025-06-17,Night,Tool Changeover,59,Major,OP107,Resolved
+DT000540,M003,Injection Molder 01,Injection Molding,2025-06-09,Afternoon,Power Outage,47,Major,OP103,Resolved
+DT000768,M002,CNC Lathe 02,CNC Lathe,2025-07-06,Afternoon,Material Shortage,46,Major,OP104,Pending
+DT000763,M001,CNC Lathe 01,CNC Lathe,2025-08-27,Morning,Power Outage,12,Minor,OP107,Resolved
+DT000690,M004,Injection Molder 02,Injection Molding,2025-08-11,Morning,Tool Changeover,5,Minor,OP105,Resolved
+DT000188,M003,Injection Molder 01,Injection Molding,2025-08-26,Afternoon,Material Shortage,6,Minor,OP107,Resolved
+DT000407,M005,Assembly Robot 01,Assembly Robot,2025-07-21,Night,Material Shortage,15,Minor,OP105,Resolved
+DT000149,M005,Assembly Robot 01,Assembly Robot,2025-08-14,Morning,Tool Changeover,13,Minor,OP106,Resolved
+DT000752,M002,CNC Lathe 02,CNC Lathe,2025-07-26,Afternoon,Power Outage,25,Major,OP102,Resolved
+DT000948,M010,Laser Cutter 01,Laser Cutter,2025-07-08,Morning,Calibration,23,Minor,OP101,Pending
+DT000909,M002,CNC Lathe 02,CNC Lathe,2025-08-18,Morning,Calibration,75,Major,OP102,Resolved
+DT000027,M008,Conveyor Unit 01,Conveyor System,2025-07-03,Morning,Power Outage,29,Major,OP109,In Progress
+DT000462,M007,Hydraulic Press 01,Press Machine,2025-07-31,Afternoon,Mechanical Breakdown,70,Major,OP101,Resolved
+DT000671,M007,Hydraulic Press 01,Press Machine,2025-07-16,Afternoon,Quality Inspection Hold,24,Major,OP107,Resolved
+DT000656,M007,Hydraulic Press 01,Press Machine,2025-08-29,Morning,Tool Changeover,35,Major,OP105,In Progress
+DT000786,M005,Assembly Robot 01,Assembly Robot,2025-08-21,Afternoon,Material Shortage,21,Major,OP106,Resolved
+DT000060,M008,Conveyor Unit 01,Conveyor System,2025-06-11,Morning,Electrical Fault,22,Minor,OP106,Resolved
+DT000715,M007,Hydraulic Press 01,Press Machine,2025-07-30,Morning,Quality Inspection Hold,15,Major,OP106,Resolved
+DT000327,M002,CNC Lathe 02,CNC Lathe,2025-06-22,Night,Quality Inspection Hold,36,Major,OP109,Pending
+DT000425,M009,CNC Mill 01,CNC Mill,2025-07-31,Afternoon,Tool Changeover,13,Minor,OP109,Resolved
+DT000721,M010,Laser Cutter 01,Laser Cutter,2025-07-03,Afternoon,Mechanical Breakdown,19,Minor,OP106,Resolved
+DT000478,M009,CNC Mill 01,CNC Mill,2025-07-08,Morning,Preventive Maintenance,11,Minor,OP109,Resolved
+DT000044,M003,Injection Molder 01,Injection Molding,2025-08-13,Afternoon,Calibration,122,Critical,OP110,Pending
+DT000662,M008,Conveyor Unit 01,Conveyor System,2025-08-12,Morning,PLC/Software Error,7,Minor,OP107,Pending
+DT000636,M008,Conveyor Unit 01,Conveyor System,2025-08-19,Morning,Calibration,10,Minor,OP107,Resolved
+DT000824,M006,Welding Robot 01,Welding Robot,2025-07-09,Night,Preventive Maintenance,12,Minor,OP105,In Progress
+DT000529,M003,Injection Molder 01,Injection Molding,2025-06-26,Night,Calibration,11,Minor,OP102,Pending
+DT000737,M003,Injection Molder 01,Injection Molding,2025-07-06,Night,PLC/Software Error,7,Minor,OP106,Resolved
+DT000484,M005,Assembly Robot 01,Assembly Robot,2025-08-18,Morning,Power Outage,24,Minor,OP104,Resolved
+DT000219,M003,Injection Molder 01,Injection Molding,2025-07-15,Afternoon,Tool Changeover,18,Minor,OP107,Resolved
+DT000742,M010,Laser Cutter 01,Laser Cutter,2025-07-21,Afternoon,Tool Changeover,73,Major,OP104,Resolved
+DT000821,M008,Conveyor Unit 01,Conveyor System,2025-07-22,Morning,Mechanical Breakdown,20,Minor,OP108,Resolved
+DT000959,M009,CNC Mill 01,CNC Mill,2025-06-09,Night,Operator Unavailable,5,Minor,OP106,Resolved
+DT000856,M006,Welding Robot 01,Welding Robot,2025-08-20,Morning,Preventive Maintenance,136,Critical,OP109,Resolved
+DT000890,M005,Assembly Robot 01,Assembly Robot,2025-08-27,Night,Power Outage,14,Minor,OP109,Resolved
+DT000610,M009,CNC Mill 01,CNC Mill,2025-08-18,Night,PLC/Software Error,10,Minor,OP106,Resolved
+DT000486,M006,Welding Robot 01,Welding Robot,2025-08-22,Afternoon,Electrical Fault,56,Major,OP101,In Progress
+DT000126,M009,CNC Mill 01,CNC Mill,2025-08-27,Morning,Operator Unavailable,27,Minor,OP108,In Progress
+DT000872,M002,CNC Lathe 02,CNC Lathe,2025-06-23,Night,Material Shortage,47,Major,OP105,Resolved
+DT000062,M007,Hydraulic Press 01,Press Machine,2025-08-14,Morning,Tool Changeover,126,Critical,OP101,In Progress
+DT000082,M006,Welding Robot 01,Welding Robot,2025-07-04,Morning,PLC/Software Error,19,Minor,OP107,Pending
+DT000681,M001,CNC Lathe 01,CNC Lathe,2025-07-26,Night,Electrical Fault,5,Major,OP102,Resolved
+DT000325,M001,CNC Lathe 01,CNC Lathe,2025-07-30,Morning,Tool Changeover,79,Critical,OP110,Resolved
+DT000386,M004,Injection Molder 02,Injection Molding,2025-07-31,Morning,Calibration,10,Minor,OP104,Resolved
+DT000958,M010,Laser Cutter 01,Laser Cutter,2025-07-19,Morning,Tool Changeover,51,Major,OP105,Resolved
+DT000057,M007,Hydraulic Press 01,Press Machine,2025-08-08,Night,Electrical Fault,61,Critical,OP102,Resolved
+DT000020,M006,Welding Robot 01,Welding Robot,2025-07-21,Afternoon,Material Shortage,58,Major,OP102,Resolved
+DT000924,M002,CNC Lathe 02,CNC Lathe,2025-08-09,Afternoon,Operator Unavailable,27,Minor,OP102,Resolved
+DT000087,M007,Hydraulic Press 01,Press Machine,2025-08-08,Morning,Tool Changeover,17,Minor,OP101,Resolved
+DT000839,M001,CNC Lathe 01,CNC Lathe,2025-07-02,Night,Quality Inspection Hold,34,Critical,OP109,Pending
+DT000759,M007,Hydraulic Press 01,Press Machine,2025-08-12,Night,Mechanical Breakdown,158,Critical,OP101,Resolved
+DT000650,M001,CNC Lathe 01,CNC Lathe,2025-06-29,Morning,PLC/Software Error,8,Minor,OP109,Resolved
+DT000317,M005,Assembly Robot 01,Assembly Robot,2025-08-19,Night,Preventive Maintenance,77,Major,OP108,Pending
+DT000035,M006,Welding Robot 01,Welding Robot,2025-06-12,Morning,Material Shortage,62,Major,OP102,Resolved
+DT000809,M010,Laser Cutter 01,Laser Cutter,2025-08-18,Morning,Power Outage,24,Major,OP108,Pending
+DT000139,M010,Laser Cutter 01,Laser Cutter,2025-07-18,Night,PLC/Software Error,5,Minor,OP106,Resolved
+DT000767,M002,CNC Lathe 02,CNC Lathe,2025-07-06,Afternoon,Tool Changeover,9,Minor,OP106,Resolved
+DT000589,M004,Injection Molder 02,Injection Molding,2025-08-14,Night,Calibration,137,Critical,OP101,In Progress
+DT000499,M002,CNC Lathe 02,CNC Lathe,2025-06-01,Night,Mechanical Breakdown,5,Minor,OP102,Resolved
+DT000539,M008,Conveyor Unit 01,Conveyor System,2025-07-24,Afternoon,Material Shortage,47,Major,OP108,Pending
+DT000801,M004,Injection Molder 02,Injection Molding,2025-06-12,Morning,Operator Unavailable,27,Minor,OP106,In Progress
+DT000556,M007,Hydraulic Press 01,Press Machine,2025-07-07,Night,Quality Inspection Hold,13,Minor,OP107,Resolved
+DT000097,M003,Injection Molder 01,Injection Molding,2025-06-12,Night,Calibration,152,Critical,OP107,Pending
+DT000084,M008,Conveyor Unit 01,Conveyor System,2025-06-05,Afternoon,Electrical Fault,63,Major,OP107,Resolved
+DT000447,M006,Welding Robot 01,Welding Robot,2025-08-13,Afternoon,Electrical Fault,8,Minor,OP107,Resolved
+DT000475,M001,CNC Lathe 01,CNC Lathe,2025-06-05,Afternoon,Power Outage,14,Minor,OP101,Resolved
+DT000765,M005,Assembly Robot 01,Assembly Robot,2025-06-27,Night,Operator Unavailable,68,Major,OP109,Resolved
+DT000367,M010,Laser Cutter 01,Laser Cutter,2025-08-08,Night,Electrical Fault,7,Minor,OP110,Resolved
+DT000874,M007,Hydraulic Press 01,Press Machine,2025-07-01,Afternoon,Quality Inspection Hold,23,Minor,OP110,Resolved
+DT000698,M003,Injection Molder 01,Injection Molding,2025-07-24,Morning,Electrical Fault,19,Minor,OP105,Pending
+DT000586,M008,Conveyor Unit 01,Conveyor System,2025-06-06,Night,Preventive Maintenance,11,Minor,OP110,Pending
+DT000886,M004,Injection Molder 02,Injection Molding,2025-07-08,Afternoon,Power Outage,5,Minor,,Resolved
+DT000905,M003,Injection Molder 01,Injection Molding,2025-07-20,Night,Tool Changeover,30,Minor,OP104,In Progress
+DT000761,M004,Injection Molder 02,Injection Molding,2025-07-14,Afternoon,Quality Inspection Hold,11,Minor,OP101,Resolved
+DT000402,M010,Laser Cutter 01,Laser Cutter,2025-06-11,Afternoon,Operator Unavailable,12,Minor,OP101,In Progress
+DT000760,M005,Assembly Robot 01,Assembly Robot,2025-06-16,Afternoon,Preventive Maintenance,15,Minor,OP101,Resolved
+DT000393,M003,Injection Molder 01,Injection Molding,2025-06-05,Afternoon,Mechanical Breakdown,5,Minor,OP101,Pending
+DT000906,M009,CNC Mill 01,CNC Mill,2025-08-25,Morning,Calibration,40,,OP109,Resolved
+DT000746,M001,CNC Lathe 01,CNC Lathe,2025-07-11,Night,Electrical Fault,8,Minor,OP105,Resolved
+DT000272,M008,Conveyor Unit 01,Conveyor System,2025-08-04,Afternoon,PLC/Software Error,17,Minor,OP108,Resolved
+DT000507,M005,Assembly Robot 01,Assembly Robot,2025-08-14,Afternoon,Power Outage,31,Major,OP101,In Progress
+DT000962,M006,Welding Robot 01,Welding Robot,2025-07-17,Morning,Calibration,42,Major,OP104,Pending
+DT000435,M005,Assembly Robot 01,Assembly Robot,2025-08-20,Morning,Mechanical Breakdown,7,Minor,OP104,Pending
+DT000649,M001,CNC Lathe 01,CNC Lathe,2025-06-29,Morning,Mechanical Breakdown,125,Critical,OP103,Pending
+DT000808,M007,Hydraulic Press 01,Press Machine,2025-06-13,Night,Electrical Fault,62,Major,OP105,Resolved
+DT000562,M001,CNC Lathe 01,CNC Lathe,2025-08-18,Night,Tool Changeover,15,Minor,OP107,Resolved
+DT000208,M008,Conveyor Unit 01,Conveyor System,2025-07-07,Night,PLC/Software Error,20,Minor,OP104,Resolved
+DT000320,M003,Injection Molder 01,Injection Molding,2025-07-02,Morning,Calibration,26,Minor,OP105,In Progress
+DT000946,M006,Welding Robot 01,Welding Robot,2025-06-21,Morning,Mechanical Breakdown,140,Critical,OP105,In Progress
+DT000133,M009,CNC Mill 01,CNC Mill,2025-07-22,Night,Electrical Fault,17,Minor,OP110,Resolved
+DT000051,M006,Welding Robot 01,Welding Robot,2025-08-04,Morning,Tool Changeover,14,Minor,OP102,Pending
+DT000239,M003,Injection Molder 01,Injection Molding,2025-06-24,Night,Preventive Maintenance,13,Minor,OP105,Pending
+DT000565,M009,CNC Mill 01,CNC Mill,2025-06-10,Night,Material Shortage,166,Critical,OP106,Resolved
+DT000593,M005,Assembly Robot 01,Assembly Robot,2025-07-01,Afternoon,Calibration,23,Minor,OP106,In Progress
+DT000451,M006,Welding Robot 01,Welding Robot,2025-08-12,Night,Power Outage,53,Major,OP108,In Progress
+DT000032,M005,Assembly Robot 01,Assembly Robot,2025-06-04,Night,Mechanical Breakdown,24,Major,OP103,Resolved
+DT000122,M006,Welding Robot 01,Welding Robot,2025-06-11,Morning,Tool Changeover,10,Minor,OP107,Resolved
+DT000212,M004,Injection Molder 02,Injection Molding,2025-08-20,Night,Material Shortage,47,Major,OP103,In Progress
+DT000352,M004,Injection Molder 02,Injection Molding,2025-07-10,Night,Mechanical Breakdown,13,Minor,OP105,Resolved
+DT000455,M010,Laser Cutter 01,Laser Cutter,2025-08-20,Afternoon,Operator Unavailable,62,Major,OP102,Pending
+DT000303,M008,Conveyor Unit 01,Conveyor System,2025-08-05,Afternoon,Quality Inspection Hold,12,Major,OP102,Pending
+DT000709,M004,Injection Molder 02,Injection Molding,2025-08-26,Afternoon,Calibration,43,Major,OP105,Pending
+DT000089,M001,CNC Lathe 01,CNC Lathe,2025-07-16,Night,PLC/Software Error,5,Minor,OP109,Pending
+DT000326,M001,CNC Lathe 01,CNC Lathe,2025-07-04,Morning,Mechanical Breakdown,16,Minor,OP103,Resolved
+DT000324,M001,CNC Lathe 01,CNC Lathe,2025-07-30,Morning,PLC/Software Error,18,Major,OP107,Resolved
+DT000256,M008,Conveyor Unit 01,Conveyor System,2025-06-03,Morning,Material Shortage,36,Major,OP110,Resolved
+DT000893,M010,Laser Cutter 01,Laser Cutter,2025-06-10,Morning,Calibration,13,Major,OP102,Pending
+DT000571,M006,Welding Robot 01,Welding Robot,2025-07-22,Night,Tool Changeover,18,Minor,OP107,Resolved
+DT000546,M008,Conveyor Unit 01,Conveyor System,2025-06-02,Morning,Operator Unavailable,15,Minor,OP107,In Progress
+DT000551,M001,CNC Lathe 01,CNC Lathe,2025-07-16,Morning,Power Outage,35,Major,OP104,In Progress
+DT000360,M006,Welding Robot 01,Welding Robot,2025-06-22,Morning,Electrical Fault,12,Minor,OP106,Resolved
+DT000052,M006,Welding Robot 01,Welding Robot,2025-08-04,Morning,Mechanical Breakdown,15,,OP110,In Progress
+DT000876,M009,CNC Mill 01,CNC Mill,2025-07-10,Night,Power Outage,11,Minor,OP105,Resolved
+DT000773,M003,Injection Molder 01,Injection Molding,2025-07-25,Morning,Calibration,18,Minor,OP104,Resolved
+DT000103,M010,Laser Cutter 01,Laser Cutter,2025-07-29,Night,Tool Changeover,10,Minor,OP106,Pending
+DT000196,M010,Laser Cutter 01,Laser Cutter,2025-06-20,Night,Tool Changeover,12,Minor,OP101,Resolved
+DT000680,M004,Injection Molder 02,Injection Molding,2025-06-25,Morning,Operator Unavailable,16,Minor,OP101,In Progress
+DT000806,M007,Hydraulic Press 01,Press Machine,2025-06-13,Night,Operator Unavailable,56,Major,OP109,Resolved
+DT000629,M001,CNC Lathe 01,CNC Lathe,2025-08-02,Afternoon,Power Outage,18,Minor,OP104,Resolved
+DT000125,M009,CNC Mill 01,CNC Mill,2025-08-27,Morning,Calibration,8,Minor,OP109,Resolved
+DT000405,M009,CNC Mill 01,CNC Mill,2025-08-11,Morning,Operator Unavailable,7,Minor,OP105,In Progress
+DT000731,M003,Injection Molder 01,Injection Molding,2025-06-16,Afternoon,Operator Unavailable,16,Minor,OP107,In Progress
+DT000288,M002,CNC Lathe 02,CNC Lathe,2025-06-27,Afternoon,Electrical Fault,19,Minor,OP106,Resolved
+DT000832,M006,Welding Robot 01,Welding Robot,2025-06-17,Afternoon,Calibration,5,Minor,OP101,Resolved
+DT000048,M001,CNC Lathe 01,CNC Lathe,2025-07-14,Morning,PLC/Software Error,11,Minor,OP109,Resolved
+DT000726,M003,Injection Molder 01,Injection Molding,2025-07-03,Afternoon,Mechanical Breakdown,7,Major,OP105,Pending
+DT000588,M004,Injection Molder 02,Injection Molding,2025-08-14,Night,PLC/Software Error,23,Minor,OP104,Pending
+DT000608,M001,CNC Lathe 01,CNC Lathe,2025-08-15,Morning,Material Shortage,7,Minor,OP109,Resolved
+DT000434,M005,Assembly Robot 01,Assembly Robot,2025-08-20,Morning,Electrical Fault,23,Minor,OP110,Resolved
+DT000675,M009,CNC Mill 01,CNC Mill,2025-06-17,Morning,Quality Inspection Hold,84,Major,OP104,Resolved
+DT000264,M008,Conveyor Unit 01,Conveyor System,2025-08-16,Night,Power Outage,113,Critical,OP110,Resolved
+DT000361,M006,Welding Robot 01,Welding Robot,2025-08-27,Night,Material Shortage,43,Major,OP104,Pending
+DT000076,M009,CNC Mill 01,CNC Mill,2025-06-11,Night,Power Outage,11,Minor,OP109,Resolved
+DT000467,M001,CNC Lathe 01,CNC Lathe,2025-08-07,Afternoon,Material Shortage,216,Critical,OP107,Resolved
+DT000300,M009,CNC Mill 01,CNC Mill,2025-07-01,Afternoon,Tool Changeover,36,Major,OP103,Resolved
+DT000535,M006,Welding Robot 01,Welding Robot,2025-06-06,Morning,Power Outage,9,Minor,OP109,Resolved
+DT000585,M008,Conveyor Unit 01,Conveyor System,2025-06-06,Night,Power Outage,15,Minor,OP101,Resolved
+DT000494,M001,CNC Lathe 01,CNC Lathe,2025-06-20,Afternoon,Material Shortage,19,Minor,OP107,Resolved
+DT000528,M005,Assembly Robot 01,Assembly Robot,2025-07-09,Night,Material Shortage,11,Minor,OP101,Resolved
+DT000169,M006,Welding Robot 01,Welding Robot,2025-08-20,Afternoon,Mechanical Breakdown,52,Major,OP104,In Progress
